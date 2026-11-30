@@ -1,0 +1,1933 @@
+run-gates: build:artifacts running 8 gate(s) with 8 worker(s) from 12 local default worker(s) of 16 CPU(s).
+run-gates: start native addon
+run-gates: start Host Typert
+run-gates: PASS native addon (1.41s)
+run-gates: PASS Host Typert (27.07s)
+run-gates: start host compiler
+run-gates: PASS host compiler (78.16s)
+run-gates: start Host bundle
+run-gates: PASS Host bundle (20.25s)
+run-gates: start Desktop bundle
+run-gates: PASS Desktop bundle (5.18s)
+run-gates: start client compiler
+run-gates: PASS client compiler (63.73s)
+run-gates: start Client bundle
+run-gates: PASS Client bundle (13.18s)
+run-gates: start Web build
+run-gates: PASS Web build (8.99s)
+
+run-gates: 8 passed, 0 failed, 0 skipped in 216.80s.
+build: recorded 383 client artifact(s) with 2 public value(s)
+ℹ config file: D:\AIproject\deepseek-harness-master\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\api\gateway\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\api\job-controller\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\api\remotes\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\api\remote-access\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\api\terminal-controller\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\api\session-controller\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\api\workspace-files\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\api\workspace-controller\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\file-upload\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\config\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\connection\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\hmr\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\locale\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\product-analytics\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\modules\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\remote-connection\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\resources\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\script-realm\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\script-realm-iframe\tsdown.config.ts 
+
+14:03:44 - Starting compilation in watch mode...
+
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\shortcuts\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\store\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-account-notifications\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-agent-preset\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-action-cards\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-agent-team\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-attachment\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-approval\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-brand-official\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-commands\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-chat\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-connector-account\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-context-menu\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-conversation\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-creation-recommendations\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-deliverables\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-directory-picker-browse\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-directory-picker-native\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-dockkit\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-file-actions\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-entry-customization\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-file-drag\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-goal\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-input-trigger\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-jobs\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-message-feedback\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-plan\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-model-selection\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-open-in-app\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-layout\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-permission-presets\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-plugin-manager\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-plugin-market\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-plugin-recommendations\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-reference\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-primitives\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-renderer\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-secret-mask\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-schedule\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-session-panel\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-session-status\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-session\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-settings\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-settings-agent-loop\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-settings-account\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-settings-general\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-settings-models\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-settings-session-log\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-settings-shell\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-settings-subagent\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-settings-web-search\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-shortcuts\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-sidebar\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-sidebar-browser\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-sidebar-documentpreview\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-sidebar-files\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-sidebar-right\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-sidebar-terminal\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-skill\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-slots\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-subagent\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-theme\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-tool\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-trajectory\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-user-questions\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-workflow-run\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\ui-workspace\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\client\web\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\client-ui-claude-code-mods\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\client-ui-cot-translation\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\client-ui-forge\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\client-ui-stats\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\client-ui-voice-input\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\cua\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\deepseek-chat-import\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\inspector\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\liveshare\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\session-inspector\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\experimental\timeline\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\extensions\cordis-client-runner\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\extensions\ui-cordis\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\session\message-quotes\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\session-query\session-log-export\tsdown.config.ts 
+ℹ config file: D:\AIproject\deepseek-harness-master\packages\typert\registry\tsdown.config.ts 
+ℹ [@deepseek-ai/dsh-api-gateway] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-api-gateway] target: es2024
+ℹ [@deepseek-ai/dsh-api-gateway] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-job-controller] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-api-job-controller] target: es2024
+ℹ [@deepseek-ai/dsh-api-job-controller] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-remote-access] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-api-remote-access] target: es2024
+ℹ [@deepseek-ai/dsh-api-remote-access] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-remotes] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-api-remotes] target: es2024
+ℹ [@deepseek-ai/dsh-api-remotes] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-session-controller] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-api-session-controller] target: es2024
+ℹ [@deepseek-ai/dsh-api-session-controller] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-workspace-controller] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-api-workspace-controller] target: es2024
+ℹ [@deepseek-ai/dsh-api-workspace-controller] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-terminal-controller] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-api-terminal-controller] target: es2024
+ℹ [@deepseek-ai/dsh-api-terminal-controller] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-config] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-config] target: es2024
+ℹ [@deepseek-ai/dsh-client-config] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-workspace-files] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-api-workspace-files] target: es2024
+ℹ [@deepseek-ai/dsh-api-workspace-files] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-connection] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-connection] target: es2024
+ℹ [@deepseek-ai/dsh-client-connection] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-file-upload] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-file-upload] target: es2024
+ℹ [@deepseek-ai/dsh-client-file-upload] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-locale] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-locale] target: es2024
+ℹ [@deepseek-ai/dsh-client-locale] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-modules] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-modules] target: es2024
+ℹ [@deepseek-ai/dsh-client-modules] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-product-analytics] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-product-analytics] target: es2024
+ℹ [@deepseek-ai/dsh-client-product-analytics] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-hmr] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-hmr] target: es2024
+ℹ [@deepseek-ai/dsh-client-hmr] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-remote-connection] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-remote-connection] target: es2024
+ℹ [@deepseek-ai/dsh-client-remote-connection] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-resources] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-resources] target: es2024
+ℹ [@deepseek-ai/dsh-client-resources] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-script-realm] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-script-realm] target: es2024
+ℹ [@deepseek-ai/dsh-client-script-realm] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe] target: es2024
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-shortcuts] entry: lib/types/index.js, lib/types/protocol.js
+ℹ [@deepseek-ai/dsh-client-shortcuts] target: es2024
+ℹ [@deepseek-ai/dsh-client-shortcuts] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-action-cards] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-action-cards] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-action-cards] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-agent-team] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-agent-team] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-agent-team] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-approval] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-approval] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-approval] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-attachment] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-attachment] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-attachment] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-brand-official] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-brand-official] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-brand-official] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-commands] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-commands] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-commands] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-chat] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-chat] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-chat] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-connector-account] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-connector-account] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-connector-account] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-context-menu] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-context-menu] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-context-menu] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-conversation] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-conversation] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-conversation] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-deliverables] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-deliverables] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-deliverables] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-file-actions] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-file-actions] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-file-actions] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-file-drag] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-file-drag] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-file-drag] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-goal] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-goal] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-goal] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-jobs] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-jobs] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-jobs] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-layout] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-layout] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-layout] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-model-selection] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-model-selection] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-model-selection] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-plan] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-plan] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-plan] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-reference] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-reference] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-reference] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-renderer] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-renderer] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-renderer] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-schedule] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-schedule] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-schedule] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-session] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-session] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-session] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-session-panel] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-session-panel] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-session-panel] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-session-status] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-session-status] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-session-status] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-settings] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-account] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-settings-account] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-account] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-general] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-settings-general] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-general] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-models] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-settings-models] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-models] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-sidebar] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-skill] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-skill] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-skill] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-subagent] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-subagent] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-subagent] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-theme] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-theme] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-theme] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-tool] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-tool] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-tool] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-trajectory] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-trajectory] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-trajectory] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-user-questions] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-user-questions] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-user-questions] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-workspace] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-workspace] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-workspace] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/api.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/remote-types.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/bridge.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/native-client.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/protocol.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/config.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/native-schema.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/native-build.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua] entry: lib/types/guidance.js
+ℹ [@deepseek-ai/dsh-cua] target: es2024
+ℹ [@deepseek-ai/dsh-cua] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-inspector] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-experimental-inspector] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-inspector] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-inspector] entry: lib/types/worker/entry.js
+ℹ [@deepseek-ai/dsh-experimental-inspector] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-inspector] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-deepseek-chat-import] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-deepseek-chat-import] target: es2024
+ℹ [@deepseek-ai/dsh-deepseek-chat-import] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-session-inspector] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-experimental-session-inspector] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-session-inspector] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-timeline] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-timeline] target: es2024
+ℹ [@deepseek-ai/dsh-timeline] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cordis-client-runner] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-cordis-client-runner] target: es2024
+ℹ [@deepseek-ai/dsh-cordis-client-runner] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-liveshare] entry: lib/types/index.js, lib/types/owner-gateway/cli.js
+ℹ [@deepseek-ai/dsh-experimental-liveshare] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-liveshare] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-cordis] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-cordis] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-cordis] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-message-quotes] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-message-quotes] target: es2024
+ℹ [@deepseek-ai/dsh-message-quotes] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-typert-registry] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-typert-registry] target: es2024
+ℹ [@deepseek-ai/dsh-typert-registry] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-gateway/client-node] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-api-gateway/client-node] target: es2024
+ℹ [@deepseek-ai/dsh-api-gateway/client-node] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-session-log-export] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-session-log-export] target: es2024
+ℹ [@deepseek-ai/dsh-session-log-export] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-connection/client-node] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-connection/client-node] target: es2024
+ℹ [@deepseek-ai/dsh-client-connection/client-node] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-typert-registry/client-node] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-typert-registry/client-node] target: es2024
+ℹ [@deepseek-ai/dsh-typert-registry/client-node] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-web] entry: lib/types/apply-injections.js
+ℹ [@deepseek-ai/dsh-client-web] target: es2024
+ℹ [@deepseek-ai/dsh-client-web] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-web] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-web] target: es2024
+ℹ [@deepseek-ai/dsh-client-web] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-store] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-store] target: es2024
+ℹ [@deepseek-ai/dsh-client-store] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-gateway/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-api-gateway/client] target: es2024
+ℹ [@deepseek-ai/dsh-api-gateway/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-job-controller/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-api-job-controller/client] target: es2024
+ℹ [@deepseek-ai/dsh-api-job-controller/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-remote-access/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-api-remote-access/client] target: es2024
+ℹ [@deepseek-ai/dsh-api-remote-access/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-remotes/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-api-remotes/client] target: es2024
+ℹ [@deepseek-ai/dsh-api-remotes/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-session-controller/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-api-session-controller/client] target: es2024
+ℹ [@deepseek-ai/dsh-api-session-controller/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-terminal-controller/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-api-terminal-controller/client] target: es2024
+ℹ [@deepseek-ai/dsh-api-terminal-controller/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-workspace-controller/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-api-workspace-controller/client] target: es2024
+ℹ [@deepseek-ai/dsh-api-workspace-controller/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-api-workspace-files/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-api-workspace-files/client] target: es2024
+ℹ [@deepseek-ai/dsh-api-workspace-files/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-config/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-config/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-config/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-connection/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-connection/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-connection/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-file-upload/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-file-upload/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-file-upload/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-hmr/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-hmr/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-hmr/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-locale/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-locale/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-locale/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-modules/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-modules/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-modules/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-product-analytics/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-product-analytics/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-product-analytics/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-dockkit] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-dockkit] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-dockkit] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-remote-connection/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-remote-connection/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-remote-connection/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-resources/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-resources/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-resources/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-script-realm/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-script-realm/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-script-realm/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-shortcuts/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-shortcuts/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-shortcuts/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-action-cards/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-action-cards/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-action-cards/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-agent-team/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-agent-team/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-agent-team/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-approval/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-approval/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-approval/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-attachment/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-attachment/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-attachment/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-brand-official/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-brand-official/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-brand-official/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-chat/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-chat/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-chat/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-commands/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-commands/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-commands/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-connector-account/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-connector-account/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-connector-account/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-context-menu/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-context-menu/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-context-menu/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-conversation/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-conversation/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-conversation/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-deliverables/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-deliverables/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-deliverables/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-primitives] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-primitives] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-primitives] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-file-actions/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-file-actions/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-file-actions/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-file-drag/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-file-drag/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-file-drag/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-goal/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-goal/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-goal/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-jobs/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-jobs/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-jobs/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-layout/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-layout/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-layout/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-model-selection/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-model-selection/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-model-selection/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-slots] entry: lib/types/index.js
+ℹ [@deepseek-ai/dsh-client-ui-slots] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-slots] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-plan/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-plan/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-plan/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-reference/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-reference/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-reference/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-renderer/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-renderer/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-renderer/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-schedule/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-schedule/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-schedule/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-session/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-session/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-session/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-session-panel/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-session-panel/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-session-panel/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-session-status/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-session-status/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-session-status/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-settings/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-general/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-settings-general/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-general/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-models/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-settings-models/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-models/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-sidebar/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-skill/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-skill/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-skill/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-subagent/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-subagent/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-subagent/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-theme/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-theme/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-theme/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-tool/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-tool/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-tool/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-trajectory/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-trajectory/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-trajectory/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-user-questions/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-user-questions/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-user-questions/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-workspace/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-workspace/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-workspace/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods/client] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation/client] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge/client] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats/client] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input/client] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cua/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-cua/client] target: es2024
+ℹ [@deepseek-ai/dsh-cua/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-deepseek-chat-import/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-deepseek-chat-import/client] target: es2024
+ℹ [@deepseek-ai/dsh-deepseek-chat-import/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-inspector/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-experimental-inspector/client] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-inspector/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-liveshare/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-experimental-liveshare/client] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-liveshare/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-experimental-session-inspector/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-experimental-session-inspector/client] target: es2024
+ℹ [@deepseek-ai/dsh-experimental-session-inspector/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-timeline/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-timeline/client] target: es2024
+ℹ [@deepseek-ai/dsh-timeline/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-cordis-client-runner/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-cordis-client-runner/client] target: es2024
+ℹ [@deepseek-ai/dsh-cordis-client-runner/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-cordis/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-cordis/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-cordis/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-message-quotes/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-message-quotes/client] target: es2024
+ℹ [@deepseek-ai/dsh-message-quotes/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-session-log-export/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-session-log-export/client] target: es2024
+ℹ [@deepseek-ai/dsh-session-log-export/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-typert-registry/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-typert-registry/client] target: es2024
+ℹ [@deepseek-ai/dsh-typert-registry/client] tsconfig: tsconfig.json
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] entry: src/client/index.ts
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] target: es2024
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] tsconfig: tsconfig.json
+ℹ Build start
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\guidance.js  12.90 kB │ gzip: 4.85 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 12.90 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\native-build.js  2.61 kB │ gzip: 1.17 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 2.61 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\bridge.js  24.30 kB │ gzip: 6.47 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 24.30 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\native-client.js  15.10 kB │ gzip: 4.67 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 15.10 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\remote-types.js  0.01 kB │ gzip: 0.03 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 0.01 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview] [ESM] lib\index.js  1.73 kB │ gzip: 0.67 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview] [ESM] 1 files, total: 1.73 kB
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 261ms.
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search] [ESM] lib\index.js  0.57 kB │ gzip: 0.37 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search] [ESM] 1 files, total: 0.57 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\config.js  2.93 kB │ gzip: 0.94 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 2.93 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal] [ESM] lib\index.js  0.21 kB │ gzip: 0.17 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal] [ESM] 1 files, total: 0.21 kB
+ℹ [@deepseek-ai/dsh-client-ui-session] [ESM] lib\index.js  0.18 kB │ gzip: 0.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-session] [ESM] 1 files, total: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right] [ESM] lib\index.js  0.23 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right] [ESM] 1 files, total: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account] [ESM] lib\index.js  2.59 kB │ gzip: 1.09 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account] [ESM] 1 files, total: 2.59 kB
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 287ms.
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 330ms.
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 333ms.
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop] [ESM] lib\index.js  0.53 kB │ gzip: 0.34 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop] [ESM] 1 files, total: 0.53 kB
+ℹ [@deepseek-ai/dsh-client-ui-workspace] [ESM] lib\index.js  0.64 kB │ gzip: 0.41 kB
+ℹ [@deepseek-ai/dsh-client-ui-workspace] [ESM] 1 files, total: 0.64 kB
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger] [ESM] lib\index.js  0.41 kB │ gzip: 0.29 kB
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger] [ESM] 1 files, total: 0.41 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\protocol.js  13.24 kB │ gzip: 3.90 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 13.24 kB
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications] [ESM] lib\index.js  0.62 kB │ gzip: 0.40 kB
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications] [ESM] 1 files, total: 0.62 kB
+ℹ [@deepseek-ai/dsh-client-ui-conversation] [ESM] lib\index.js  1.56 kB │ gzip: 0.77 kB
+ℹ [@deepseek-ai/dsh-client-ui-conversation] [ESM] 1 files, total: 1.56 kB
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse] [ESM] lib\index.js  0.52 kB │ gzip: 0.36 kB
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse] [ESM] 1 files, total: 0.52 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\api.js  23.84 kB │ gzip: 6.32 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 23.84 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\native-schema.js  15.10 kB │ gzip: 4.58 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 15.10 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market] [ESM] lib\index.js  0.26 kB │ gzip: 0.20 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market] [ESM] 1 files, total: 0.26 kB
+ℹ [@deepseek-ai/dsh-client-ui-jobs] [ESM] lib\index.js  0.38 kB │ gzip: 0.27 kB
+ℹ [@deepseek-ai/dsh-client-ui-jobs] [ESM] 1 files, total: 0.38 kB
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback] [ESM] lib\index.js  0.42 kB │ gzip: 0.30 kB
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback] [ESM] 1 files, total: 0.42 kB
+ℹ [@deepseek-ai/dsh-client-ui-renderer] [ESM] lib\index.js  0.18 kB │ gzip: 0.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-renderer] [ESM] 1 files, total: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-general] [ESM] lib\index.js  0.49 kB │ gzip: 0.34 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-general] [ESM] 1 files, total: 0.49 kB
+ℹ [@deepseek-ai/dsh-client-ui-schedule] [ESM] lib\index.js  0.31 kB │ gzip: 0.24 kB
+ℹ [@deepseek-ai/dsh-client-ui-schedule] [ESM] 1 files, total: 0.31 kB
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset] [ESM] lib\index.js  0.42 kB │ gzip: 0.30 kB
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset] [ESM] 1 files, total: 0.42 kB
+ℹ [@deepseek-ai/dsh-api-remote-access] [ESM] lib\index.js  17.11 kB │ gzip: 5.64 kB
+ℹ [@deepseek-ai/dsh-api-remote-access] [ESM] 1 files, total: 17.11 kB
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask] [ESM] lib\index.js  0.42 kB │ gzip: 0.30 kB
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask] [ESM] 1 files, total: 0.42 kB
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe] [ESM] lib\index.js  0.21 kB │ gzip: 0.17 kB
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe] [ESM] 1 files, total: 0.21 kB
+ℹ [@deepseek-ai/dsh-client-ui-context-menu] [ESM] lib\index.js  0.54 kB │ gzip: 0.36 kB
+ℹ [@deepseek-ai/dsh-client-ui-context-menu] [ESM] 1 files, total: 0.54 kB
+ℹ [@deepseek-ai/dsh-client-script-realm] [ESM] lib\index.js  0.16 kB │ gzip: 0.14 kB
+ℹ [@deepseek-ai/dsh-client-script-realm] [ESM] 1 files, total: 0.16 kB
+ℹ [@deepseek-ai/dsh-session-log-export] [ESM] lib\index.js  38.91 kB │ gzip: 12.10 kB
+ℹ [@deepseek-ai/dsh-session-log-export] [ESM] 1 files, total: 38.91 kB
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 359ms.
+✔ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview] Rebuilt in 362ms.
+ℹ [@deepseek-ai/dsh-client-ui-agent-team] [ESM] lib\index.js  0.24 kB │ gzip: 0.19 kB
+ℹ [@deepseek-ai/dsh-client-ui-agent-team] [ESM] 1 files, total: 0.24 kB
+ℹ [@deepseek-ai/dsh-client-ui-connector-account] [ESM] lib\index.js  8.85 kB │ gzip: 2.93 kB
+ℹ [@deepseek-ai/dsh-client-ui-connector-account] [ESM] 1 files, total: 8.85 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager] [ESM] lib\index.js  5.54 kB │ gzip: 2.11 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager] [ESM] 1 files, total: 5.54 kB
+ℹ [@deepseek-ai/dsh-client-ui-layout] [ESM] lib\index.js  0.18 kB │ gzip: 0.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-layout] [ESM] 1 files, total: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run] [ESM] lib\index.js  0.19 kB │ gzip: 0.17 kB
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run] [ESM] 1 files, total: 0.19 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent] [ESM] lib\index.js  0.57 kB │ gzip: 0.36 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent] [ESM] 1 files, total: 0.57 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-models] [ESM] lib\index.js  0.54 kB │ gzip: 0.35 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-models] [ESM] 1 files, total: 0.54 kB
+ℹ [@deepseek-ai/dsh-client-ui-plan] [ESM] lib\index.js  0.58 kB │ gzip: 0.38 kB
+ℹ [@deepseek-ai/dsh-client-ui-plan] [ESM] 1 files, total: 0.58 kB
+ℹ [@deepseek-ai/dsh-client-ui-brand-official] [ESM] lib\index.js  0.32 kB │ gzip: 0.25 kB
+ℹ [@deepseek-ai/dsh-client-ui-brand-official] [ESM] 1 files, total: 0.32 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-actions] [ESM] lib\index.js  0.18 kB │ gzip: 0.15 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-actions] [ESM] 1 files, total: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-chat] [ESM] lib\index.js  3.70 kB │ gzip: 1.42 kB
+ℹ [@deepseek-ai/dsh-client-ui-chat] [ESM] 1 files, total: 3.70 kB
+ℹ [@deepseek-ai/dsh-client-ui-action-cards] [ESM] lib\index.js  0.23 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-action-cards] [ESM] 1 files, total: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-goal] [ESM] lib\index.js  0.40 kB │ gzip: 0.29 kB
+ℹ [@deepseek-ai/dsh-client-ui-goal] [ESM] 1 files, total: 0.40 kB
+ℹ [@deepseek-ai/dsh-client-ui-subagent] [ESM] lib\index.js  0.41 kB │ gzip: 0.29 kB
+ℹ [@deepseek-ai/dsh-client-ui-subagent] [ESM] 1 files, total: 0.41 kB
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization] [ESM] lib\index.js  0.15 kB │ gzip: 0.14 kB
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization] [ESM] 1 files, total: 0.15 kB
+ℹ [@deepseek-ai/dsh-client-ui-attachment] [ESM] lib\index.js  0.23 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-attachment] [ESM] 1 files, total: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-config] [ESM] lib\index.js  0.12 kB │ gzip: 0.12 kB
+ℹ [@deepseek-ai/dsh-client-config] [ESM] 1 files, total: 0.12 kB
+ℹ [@deepseek-ai/dsh-experimental-session-inspector] [ESM] lib\index.js  0.23 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-experimental-session-inspector] [ESM] 1 files, total: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-panel] [ESM] lib\index.js  0.38 kB │ gzip: 0.27 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-panel] [ESM] 1 files, total: 0.38 kB
+✔ [@deepseek-ai/dsh-client-ui-settings-web-search] Rebuilt in 384ms.
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 384ms.
+✔ [@deepseek-ai/dsh-client-ui-sidebar-terminal] Rebuilt in 385ms.
+✔ [@deepseek-ai/dsh-client-ui-session] Rebuilt in 386ms.
+✔ [@deepseek-ai/dsh-client-ui-sidebar-right] Rebuilt in 386ms.
+✔ [@deepseek-ai/dsh-client-ui-settings-account] Rebuilt in 387ms.
+ℹ [@deepseek-ai/dsh-client-ui-tool] [ESM] lib\index.js  0.18 kB │ gzip: 0.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-tool] [ESM] 1 files, total: 0.18 kB
+ℹ [@deepseek-ai/dsh-cordis-client-runner] [ESM] lib\index.js  0.43 kB │ gzip: 0.31 kB
+ℹ [@deepseek-ai/dsh-cordis-client-runner] [ESM] 1 files, total: 0.43 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell] [ESM] lib\index.js  0.52 kB │ gzip: 0.34 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell] [ESM] 1 files, total: 0.52 kB
+ℹ [@deepseek-ai/dsh-typert-registry] [ESM] lib\index.js  24.45 kB │ gzip: 5.54 kB
+ℹ [@deepseek-ai/dsh-typert-registry] [ESM] 1 files, total: 24.45 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-status] [ESM] lib\index.js  9.49 kB │ gzip: 3.25 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-status] [ESM] 1 files, total: 9.49 kB
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app] [ESM] lib\index.js  0.48 kB │ gzip: 0.34 kB
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app] [ESM] 1 files, total: 0.48 kB
+ℹ [@deepseek-ai/dsh-client-resources] [ESM] lib\index.js  0.23 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-resources] [ESM] 1 files, total: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files] [ESM] lib\index.js  0.23 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files] [ESM] 1 files, total: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser] [ESM] lib\index.js  0.20 kB │ gzip: 0.17 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser] [ESM] 1 files, total: 0.20 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-drag] [ESM] lib\index.js  0.23 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-drag] [ESM] 1 files, total: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-approval] [ESM] lib\index.js  0.20 kB │ gzip: 0.17 kB
+ℹ [@deepseek-ai/dsh-client-ui-approval] [ESM] 1 files, total: 0.20 kB
+ℹ [@deepseek-ai/dsh-client-ui-reference] [ESM] lib\index.js  0.41 kB │ gzip: 0.30 kB
+ℹ [@deepseek-ai/dsh-client-ui-reference] [ESM] 1 files, total: 0.41 kB
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets] [ESM] lib\index.js  0.46 kB │ gzip: 0.32 kB
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets] [ESM] 1 files, total: 0.46 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log] [ESM] lib\index.js  0.20 kB │ gzip: 0.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log] [ESM] 1 files, total: 0.20 kB
+ℹ [@deepseek-ai/dsh-client-ui-commands] [ESM] lib\index.js  0.49 kB │ gzip: 0.33 kB
+ℹ [@deepseek-ai/dsh-client-ui-commands] [ESM] 1 files, total: 0.49 kB
+ℹ [@deepseek-ai/dsh-api-job-controller] [ESM] lib\index.js  14.37 kB │ gzip: 4.73 kB
+ℹ [@deepseek-ai/dsh-api-job-controller] [ESM] 1 files, total: 14.37 kB
+ℹ [@deepseek-ai/dsh-client-locale] [ESM] lib\index.js  1.44 kB │ gzip: 0.73 kB
+ℹ [@deepseek-ai/dsh-client-locale] [ESM] 1 files, total: 1.44 kB
+✔ [@deepseek-ai/dsh-client-ui-settings-agent-loop] Rebuilt in 448ms.
+✔ [@deepseek-ai/dsh-client-ui-workspace] Rebuilt in 448ms.
+✔ [@deepseek-ai/dsh-client-ui-input-trigger] Rebuilt in 449ms.
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 449ms.
+✔ [@deepseek-ai/dsh-client-ui-account-notifications] Rebuilt in 451ms.
+✔ [@deepseek-ai/dsh-client-ui-conversation] Rebuilt in 450ms.
+✔ [@deepseek-ai/dsh-client-ui-directory-picker-browse] Rebuilt in 451ms.
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 451ms.
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 452ms.
+✔ [@deepseek-ai/dsh-client-ui-plugin-market] Rebuilt in 453ms.
+✔ [@deepseek-ai/dsh-client-ui-jobs] Rebuilt in 455ms.
+✔ [@deepseek-ai/dsh-client-ui-message-feedback] Rebuilt in 454ms.
+✔ [@deepseek-ai/dsh-client-ui-renderer] Rebuilt in 454ms.
+✔ [@deepseek-ai/dsh-client-ui-settings-general] Rebuilt in 456ms.
+✔ [@deepseek-ai/dsh-client-ui-schedule] Rebuilt in 458ms.
+✔ [@deepseek-ai/dsh-client-ui-agent-preset] Rebuilt in 458ms.
+✔ [@deepseek-ai/dsh-api-remote-access] Rebuilt in 459ms.
+✔ [@deepseek-ai/dsh-client-ui-secret-mask] Rebuilt in 459ms.
+✔ [@deepseek-ai/dsh-client-script-realm-iframe] Rebuilt in 460ms.
+✔ [@deepseek-ai/dsh-client-ui-context-menu] Rebuilt in 459ms.
+✔ [@deepseek-ai/dsh-client-script-realm] Rebuilt in 461ms.
+✔ [@deepseek-ai/dsh-session-log-export] Rebuilt in 459ms.
+ℹ [@deepseek-ai/dsh-client-shortcuts] [ESM] lib\protocol.js  20.36 kB │ gzip: 6.06 kB
+ℹ [@deepseek-ai/dsh-client-shortcuts] [ESM] lib\index.js      0.60 kB │ gzip: 0.40 kB
+ℹ [@deepseek-ai/dsh-client-shortcuts] [ESM] 2 files, total: 20.97 kB
+ℹ [@deepseek-ai/dsh-client-ui-cordis] [ESM] lib\index.js  0.41 kB │ gzip: 0.29 kB
+ℹ [@deepseek-ai/dsh-client-ui-cordis] [ESM] 1 files, total: 0.41 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations] [ESM] lib\index.js  0.23 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations] [ESM] 1 files, total: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-skill] [ESM] lib\index.js  0.41 kB │ gzip: 0.29 kB
+ℹ [@deepseek-ai/dsh-client-ui-skill] [ESM] 1 files, total: 0.41 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings] [ESM] lib\index.js  0.87 kB │ gzip: 0.48 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings] [ESM] 1 files, total: 0.87 kB
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations] [ESM] lib\index.js  0.23 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations] [ESM] 1 files, total: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-trajectory] [ESM] lib\index.js  9.08 kB │ gzip: 3.06 kB
+ℹ [@deepseek-ai/dsh-client-ui-trajectory] [ESM] 1 files, total: 9.08 kB
+ℹ [@deepseek-ai/dsh-client-ui-user-questions] [ESM] lib\index.js  0.50 kB │ gzip: 0.33 kB
+ℹ [@deepseek-ai/dsh-client-ui-user-questions] [ESM] 1 files, total: 0.50 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input] [ESM] lib\index.js  0.21 kB │ gzip: 0.17 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input] [ESM] 1 files, total: 0.21 kB
+ℹ [@deepseek-ai/dsh-message-quotes] [ESM] lib\index.js  0.20 kB │ gzip: 0.15 kB
+ℹ [@deepseek-ai/dsh-message-quotes] [ESM] 1 files, total: 0.20 kB
+ℹ [@deepseek-ai/dsh-client-ui-deliverables] [ESM] lib\index.js  11.01 kB │ gzip: 3.11 kB
+ℹ [@deepseek-ai/dsh-client-ui-deliverables] [ESM] 1 files, total: 11.01 kB
+✔ [@deepseek-ai/dsh-client-ui-agent-team] Rebuilt in 552ms.
+✔ [@deepseek-ai/dsh-client-ui-connector-account] Rebuilt in 551ms.
+✔ [@deepseek-ai/dsh-client-ui-plugin-manager] Rebuilt in 552ms.
+✔ [@deepseek-ai/dsh-client-ui-layout] Rebuilt in 552ms.
+✔ [@deepseek-ai/dsh-client-ui-workflow-run] Rebuilt in 553ms.
+✔ [@deepseek-ai/dsh-client-ui-settings-subagent] Rebuilt in 554ms.
+✔ [@deepseek-ai/dsh-client-ui-settings-models] Rebuilt in 554ms.
+✔ [@deepseek-ai/dsh-client-ui-plan] Rebuilt in 555ms.
+✔ [@deepseek-ai/dsh-client-ui-brand-official] Rebuilt in 556ms.
+✔ [@deepseek-ai/dsh-client-ui-file-actions] Rebuilt in 554ms.
+✔ [@deepseek-ai/dsh-client-ui-chat] Rebuilt in 556ms.
+✔ [@deepseek-ai/dsh-client-ui-action-cards] Rebuilt in 555ms.
+✔ [@deepseek-ai/dsh-client-ui-goal] Rebuilt in 558ms.
+✔ [@deepseek-ai/dsh-client-ui-subagent] Rebuilt in 559ms.
+✔ [@deepseek-ai/dsh-client-ui-entry-customization] Rebuilt in 557ms.
+✔ [@deepseek-ai/dsh-client-ui-attachment] Rebuilt in 560ms.
+✔ [@deepseek-ai/dsh-client-config] Rebuilt in 559ms.
+✔ [@deepseek-ai/dsh-experimental-session-inspector] Rebuilt in 560ms.
+✔ [@deepseek-ai/dsh-client-ui-session-panel] Rebuilt in 562ms.
+ℹ [@deepseek-ai/dsh-client-web] lib\apply-injections.js      1.18 kB │ gzip: 0.56 kB
+ℹ [@deepseek-ai/dsh-client-web] lib\apply-injections.js.map  2.58 kB │ gzip: 1.13 kB
+ℹ [@deepseek-ai/dsh-client-web] 2 files, total: 3.75 kB
+ℹ [@deepseek-ai/dsh-client-ui-model-selection] [ESM] lib\index.js  0.41 kB │ gzip: 0.29 kB
+ℹ [@deepseek-ai/dsh-client-ui-model-selection] [ESM] 1 files, total: 0.41 kB
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native] [ESM] lib\index.js  0.50 kB │ gzip: 0.35 kB
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native] [ESM] 1 files, total: 0.50 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods] [ESM] lib\index.js  0.26 kB │ gzip: 0.20 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods] [ESM] 1 files, total: 0.26 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar] [ESM] lib\index.js  0.18 kB │ gzip: 0.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar] [ESM] 1 files, total: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-hmr] [ESM] lib\index.js  9.28 kB │ gzip: 3.31 kB
+ℹ [@deepseek-ai/dsh-client-hmr] [ESM] 1 files, total: 9.28 kB
+ℹ [@deepseek-ai/dsh-api-remotes] [ESM] lib\index.js  7.16 kB │ gzip: 2.46 kB
+ℹ [@deepseek-ai/dsh-api-remotes] [ESM] 1 files, total: 7.16 kB
+ℹ [@deepseek-ai/dsh-api-workspace-files] [ESM] lib\index.js  33.44 kB │ gzip: 9.73 kB
+ℹ [@deepseek-ai/dsh-api-workspace-files] [ESM] 1 files, total: 33.44 kB
+✔ [@deepseek-ai/dsh-client-ui-tool] Rebuilt in 583ms.
+✔ [@deepseek-ai/dsh-cordis-client-runner] Rebuilt in 583ms.
+✔ [@deepseek-ai/dsh-client-ui-settings-shell] Rebuilt in 585ms.
+✔ [@deepseek-ai/dsh-typert-registry] Rebuilt in 584ms.
+✔ [@deepseek-ai/dsh-client-ui-session-status] Rebuilt in 585ms.
+✔ [@deepseek-ai/dsh-client-resources] Rebuilt in 585ms.
+✔ [@deepseek-ai/dsh-client-ui-open-in-app] Rebuilt in 585ms.
+✔ [@deepseek-ai/dsh-client-ui-sidebar-files] Rebuilt in 588ms.
+✔ [@deepseek-ai/dsh-client-ui-sidebar-browser] Rebuilt in 588ms.
+✔ [@deepseek-ai/dsh-client-ui-file-drag] Rebuilt in 589ms.
+✔ [@deepseek-ai/dsh-client-ui-approval] Rebuilt in 589ms.
+✔ [@deepseek-ai/dsh-client-ui-reference] Rebuilt in 588ms.
+✔ [@deepseek-ai/dsh-client-ui-permission-presets] Rebuilt in 591ms.
+✔ [@deepseek-ai/dsh-client-ui-settings-session-log] Rebuilt in 591ms.
+✔ [@deepseek-ai/dsh-client-ui-commands] Rebuilt in 592ms.
+✔ [@deepseek-ai/dsh-api-job-controller] Rebuilt in 593ms.
+✔ [@deepseek-ai/dsh-client-locale] Rebuilt in 591ms.
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation] [ESM] lib\index.js  9.55 kB │ gzip: 3.23 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation] [ESM] 1 files, total: 9.55 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats] [ESM] lib\index.js  0.18 kB │ gzip: 0.16 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats] [ESM] 1 files, total: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts] [ESM] lib\index.js  0.22 kB │ gzip: 0.18 kB
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts] [ESM] 1 files, total: 0.22 kB
+✔ [@deepseek-ai/dsh-client-ui-cordis] Rebuilt in 635ms.
+✔ [@deepseek-ai/dsh-client-shortcuts] Rebuilt in 636ms.
+✔ [@deepseek-ai/dsh-client-ui-plugin-recommendations] Rebuilt in 635ms.
+✔ [@deepseek-ai/dsh-client-ui-skill] Rebuilt in 637ms.
+✔ [@deepseek-ai/dsh-client-ui-settings] Rebuilt in 637ms.
+✔ [@deepseek-ai/dsh-client-ui-creation-recommendations] Rebuilt in 637ms.
+✔ [@deepseek-ai/dsh-client-ui-trajectory] Rebuilt in 639ms.
+✔ [@deepseek-ai/dsh-client-ui-user-questions] Rebuilt in 639ms.
+✔ [@deepseek-ai/dsh-experimental-client-ui-voice-input] Rebuilt in 639ms.
+✔ [@deepseek-ai/dsh-message-quotes] Rebuilt in 639ms.
+✔ [@deepseek-ai/dsh-client-ui-deliverables] Rebuilt in 641ms.
+ℹ [@deepseek-ai/dsh-client-file-upload] [ESM] lib\index.js  15.44 kB │ gzip: 5.00 kB
+ℹ [@deepseek-ai/dsh-client-file-upload] [ESM] 1 files, total: 15.44 kB
+✔ [@deepseek-ai/dsh-client-web] Rebuilt in 673ms.
+✔ [@deepseek-ai/dsh-client-ui-directory-picker-native] Rebuilt in 675ms.
+✔ [@deepseek-ai/dsh-client-ui-model-selection] Rebuilt in 673ms.
+✔ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods] Rebuilt in 675ms.
+✔ [@deepseek-ai/dsh-api-remotes] Rebuilt in 681ms.
+✔ [@deepseek-ai/dsh-client-hmr] Rebuilt in 679ms.
+ℹ [@deepseek-ai/dsh-client-ui-theme] [ESM] lib\index.js  8.26 kB │ gzip: 2.91 kB
+ℹ [@deepseek-ai/dsh-client-ui-theme] [ESM] 1 files, total: 8.26 kB
+ℹ [@deepseek-ai/dsh-api-workspace-controller] [ESM] lib\index.js  39.92 kB │ gzip: 9.56 kB
+ℹ [@deepseek-ai/dsh-api-workspace-controller] [ESM] 1 files, total: 39.92 kB
+✔ [@deepseek-ai/dsh-client-ui-sidebar] Rebuilt in 681ms.
+✔ [@deepseek-ai/dsh-api-workspace-files] Rebuilt in 684ms.
+ℹ [@deepseek-ai/dsh-client-connection] [ESM] lib\index.js  30.93 kB │ gzip: 9.93 kB
+ℹ [@deepseek-ai/dsh-client-connection] [ESM] 1 files, total: 30.93 kB
+✔ [@deepseek-ai/dsh-client-file-upload] Rebuilt in 723ms.
+✔ [@deepseek-ai/dsh-client-ui-shortcuts] Rebuilt in 727ms.
+✔ [@deepseek-ai/dsh-experimental-client-ui-cot-translation] Rebuilt in 727ms.
+✔ [@deepseek-ai/dsh-experimental-client-ui-stats] Rebuilt in 727ms.
+✔ [@deepseek-ai/dsh-client-ui-theme] Rebuilt in 756ms.
+✔ [@deepseek-ai/dsh-api-workspace-controller] Rebuilt in 757ms.
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge] [ESM] lib\index.js  254.65 kB │ gzip: 59.82 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge] [ESM] 1 files, total: 254.65 kB
+ℹ [@deepseek-ai/dsh-api-gateway] [ESM] lib\index.js  76.08 kB │ gzip: 19.84 kB
+ℹ [@deepseek-ai/dsh-api-gateway] [ESM] 1 files, total: 76.08 kB
+✔ [@deepseek-ai/dsh-client-connection] Rebuilt in 792ms.
+ℹ [@deepseek-ai/dsh-client-remote-connection] [ESM] lib\index.js  79.12 kB │ gzip: 23.43 kB
+ℹ [@deepseek-ai/dsh-client-remote-connection] [ESM] 1 files, total: 79.12 kB
+ℹ [@deepseek-ai/dsh-client-store] lib\index.js       6.81 kB │ gzip: 2.79 kB
+ℹ [@deepseek-ai/dsh-client-store] lib\index.js.map  11.02 kB │ gzip: 4.14 kB
+ℹ [@deepseek-ai/dsh-client-store] 2 files, total: 17.83 kB
+ℹ [@deepseek-ai/dsh-typert-registry/client-node] [ESM] lib\client.node.js      24.70 kB │ gzip:  5.65 kB
+ℹ [@deepseek-ai/dsh-typert-registry/client-node] [ESM] lib\client.node.js.map  47.62 kB │ gzip: 10.85 kB
+ℹ [@deepseek-ai/dsh-typert-registry/client-node] [ESM] 2 files, total: 72.31 kB
+ℹ [@deepseek-ai/dsh-api-terminal-controller] [ESM] lib\index.js  55.81 kB │ gzip: 14.82 kB
+ℹ [@deepseek-ai/dsh-api-terminal-controller] [ESM] 1 files, total: 55.81 kB
+✔ [@deepseek-ai/dsh-experimental-client-ui-forge] Rebuilt in 839ms.
+✔ [@deepseek-ai/dsh-api-gateway] Rebuilt in 841ms.
+✔ [@deepseek-ai/dsh-client-remote-connection] Rebuilt in 878ms.
+✔ [@deepseek-ai/dsh-client-store] Rebuilt in 880ms.
+✔ [@deepseek-ai/dsh-typert-registry/client-node] Rebuilt in 878ms.
+✔ [@deepseek-ai/dsh-api-terminal-controller] Rebuilt in 879ms.
+ℹ [@deepseek-ai/dsh-deepseek-chat-import] [ESM] lib\index.js  58.71 kB │ gzip: 17.32 kB
+ℹ [@deepseek-ai/dsh-deepseek-chat-import] [ESM] 1 files, total: 58.71 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] lib\index.js  115.15 kB │ gzip: 32.15 kB
+ℹ [@deepseek-ai/dsh-cua] [ESM] 1 files, total: 115.15 kB
+ℹ [@deepseek-ai/dsh-api-session-controller] [ESM] lib\index.js  162.98 kB │ gzip: 36.51 kB
+ℹ [@deepseek-ai/dsh-api-session-controller] [ESM] 1 files, total: 162.98 kB
+ℹ [@deepseek-ai/dsh-timeline] [ESM] lib\index.js  143.58 kB │ gzip: 37.46 kB
+ℹ [@deepseek-ai/dsh-timeline] [ESM] 1 files, total: 143.58 kB
+✔ [@deepseek-ai/dsh-deepseek-chat-import] Rebuilt in 945ms.
+✔ [@deepseek-ai/dsh-cua] Rebuilt in 946ms.
+ℹ [@deepseek-ai/dsh-client-connection/client-node] [ESM] lib\client.node.js      23.20 kB │ gzip:  7.01 kB
+ℹ [@deepseek-ai/dsh-client-connection/client-node] [ESM] lib\client.node.js.map  65.32 kB │ gzip: 18.34 kB
+ℹ [@deepseek-ai/dsh-client-connection/client-node] [ESM] 2 files, total: 88.52 kB
+✔ [@deepseek-ai/dsh-api-session-controller] Rebuilt in 971ms.
+✔ [@deepseek-ai/dsh-timeline] Rebuilt in 972ms.
+ℹ [@deepseek-ai/dsh-client-product-analytics] [ESM] lib\index.js  15.92 kB │ gzip: 5.37 kB
+ℹ [@deepseek-ai/dsh-client-product-analytics] [ESM] 1 files, total: 15.92 kB
+✔ [@deepseek-ai/dsh-client-connection/client-node] Rebuilt in 1048ms.
+ℹ [@deepseek-ai/dsh-client-product-analytics/client] [CJS] lib\client.js      1.34 kB │ gzip: 0.67 kB
+ℹ [@deepseek-ai/dsh-client-product-analytics/client] [CJS] lib\client.js.map  2.95 kB │ gzip: 1.26 kB
+ℹ [@deepseek-ai/dsh-client-product-analytics/client] [CJS] 2 files, total: 4.29 kB
+✔ [@deepseek-ai/dsh-client-product-analytics] Rebuilt in 1082ms.
+ℹ [@deepseek-ai/dsh-client-script-realm/client] [CJS] lib\client.js      1.45 kB │ gzip: 0.65 kB
+ℹ [@deepseek-ai/dsh-client-script-realm/client] [CJS] lib\client.js.map  3.43 kB │ gzip: 1.24 kB
+ℹ [@deepseek-ai/dsh-client-script-realm/client] [CJS] 2 files, total: 4.88 kB
+ℹ [@deepseek-ai/dsh-client-config/client] [CJS] lib\client.js      0.30 kB │ gzip: 0.23 kB
+ℹ [@deepseek-ai/dsh-client-config/client] [CJS] lib\client.js.map  0.40 kB │ gzip: 0.29 kB
+ℹ [@deepseek-ai/dsh-client-config/client] [CJS] 2 files, total: 0.70 kB
+ℹ [@deepseek-ai/dsh-client-modules] [ESM] lib\index.js  58.89 kB │ gzip: 18.14 kB
+ℹ [@deepseek-ai/dsh-client-modules] [ESM] 1 files, total: 58.89 kB
+✔ [@deepseek-ai/dsh-client-product-analytics/client] Rebuilt in 1168ms.
+✔ [@deepseek-ai/dsh-client-modules] Rebuilt in 1179ms.
+✔ [@deepseek-ai/dsh-client-script-realm/client] Rebuilt in 1229ms.
+ℹ [@deepseek-ai/dsh-api-gateway/client-node] [ESM] lib\client.node.js       73.69 kB │ gzip: 18.54 kB
+ℹ [@deepseek-ai/dsh-api-gateway/client-node] [ESM] lib\client.node.js.map  162.09 kB │ gzip: 38.48 kB
+ℹ [@deepseek-ai/dsh-api-gateway/client-node] [ESM] 2 files, total: 235.79 kB
+ℹ [@deepseek-ai/dsh-experimental-inspector] [ESM] lib\index.js  96.17 kB │ gzip: 23.54 kB
+ℹ [@deepseek-ai/dsh-experimental-inspector] [ESM] 1 files, total: 96.17 kB
+ℹ [@deepseek-ai/dsh-experimental-liveshare] [ESM] lib\index.js                   363.62 kB │ gzip: 93.92 kB
+ℹ [@deepseek-ai/dsh-experimental-liveshare] [ESM] lib\owner-gateway\cli.js        15.40 kB │ gzip:  4.62 kB
+ℹ [@deepseek-ai/dsh-experimental-liveshare] [ESM] lib\retry-backoff-ccJYtzOj.js    5.32 kB │ gzip:  2.11 kB
+ℹ [@deepseek-ai/dsh-experimental-liveshare] [ESM] 3 files, total: 384.34 kB
+✔ [@deepseek-ai/dsh-client-config/client] Rebuilt in 1276ms.
+ℹ [@deepseek-ai/dsh-experimental-inspector] [ESM] lib\worker.js  267.01 kB │ gzip: 56.59 kB
+ℹ [@deepseek-ai/dsh-experimental-inspector] [ESM] 1 files, total: 267.01 kB
+✔ [@deepseek-ai/dsh-api-gateway/client-node] Rebuilt in 1340ms.
+✔ [@deepseek-ai/dsh-experimental-inspector] Rebuilt in 1338ms.
+✔ [@deepseek-ai/dsh-experimental-liveshare] Rebuilt in 1339ms.
+✔ [@deepseek-ai/dsh-experimental-inspector] Rebuilt in 1380ms.
+ℹ [@deepseek-ai/dsh-client-ui-slots] lib\index.js      25.18 kB │ gzip:  6.93 kB
+ℹ [@deepseek-ai/dsh-client-ui-slots] lib\index.js.map  89.78 kB │ gzip: 23.07 kB
+ℹ [@deepseek-ai/dsh-client-ui-slots] 2 files, total: 114.96 kB
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe/client] [CJS] lib\client.js      5.11 kB │ gzip: 1.69 kB
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe/client] [CJS] lib\client.js.map  8.15 kB │ gzip: 2.58 kB
+ℹ [@deepseek-ai/dsh-client-script-realm-iframe/client] [CJS] 2 files, total: 13.26 kB
+ℹ [@deepseek-ai/dsh-client-resources/client] [CJS] lib\client.js       3.66 kB │ gzip: 1.34 kB
+ℹ [@deepseek-ai/dsh-client-resources/client] [CJS] lib\client.js.map  10.00 kB │ gzip: 3.24 kB
+ℹ [@deepseek-ai/dsh-client-resources/client] [CJS] 2 files, total: 13.66 kB
+ℹ [@deepseek-ai/dsh-api-workspace-controller/client] [CJS] lib\client.js      12.14 kB │ gzip: 2.94 kB
+ℹ [@deepseek-ai/dsh-api-workspace-controller/client] [CJS] lib\client.js.map  31.56 kB │ gzip: 6.94 kB
+ℹ [@deepseek-ai/dsh-api-workspace-controller/client] [CJS] 2 files, total: 43.70 kB
+ℹ [@deepseek-ai/dsh-api-job-controller/client] [CJS] lib\client.js       6.10 kB │ gzip: 2.00 kB
+ℹ [@deepseek-ai/dsh-api-job-controller/client] [CJS] lib\client.js.map  20.84 kB │ gzip: 6.04 kB
+ℹ [@deepseek-ai/dsh-api-job-controller/client] [CJS] 2 files, total: 26.94 kB
+✔ [@deepseek-ai/dsh-client-ui-slots] Rebuilt in 1512ms.
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native/client] [CJS] lib\client.js      1.79 kB │ gzip: 0.75 kB
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native/client] [CJS] lib\client.js.map  5.60 kB │ gzip: 2.12 kB
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-native/client] [CJS] 2 files, total: 7.39 kB
+ℹ [@deepseek-ai/dsh-typert-registry/client] [CJS] lib\client.browser.js      17.74 kB │ gzip: 4.24 kB
+ℹ [@deepseek-ai/dsh-typert-registry/client] [CJS] lib\client.browser.js.map  34.27 kB │ gzip: 7.38 kB
+ℹ [@deepseek-ai/dsh-typert-registry/client] [CJS] 2 files, total: 52.00 kB
+✔ [@deepseek-ai/dsh-client-script-realm-iframe/client] Rebuilt in 1717ms.
+✔ [@deepseek-ai/dsh-api-workspace-controller/client] Rebuilt in 1716ms.
+✔ [@deepseek-ai/dsh-client-resources/client] Rebuilt in 1717ms.
+✔ [@deepseek-ai/dsh-api-job-controller/client] Rebuilt in 1718ms.
+✔ [@deepseek-ai/dsh-typert-registry/client] Rebuilt in 1731ms.
+✔ [@deepseek-ai/dsh-client-ui-directory-picker-native/client] Rebuilt in 1734ms.
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell/client] [CJS] lib\client.js      10.34 kB │ gzip: 4.69 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell/client] [CJS] lib\client.js.map  17.86 kB │ gzip: 6.55 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-shell/client] [CJS] 2 files, total: 28.19 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop/client] [CJS] lib\client.js       8.60 kB │ gzip: 4.06 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop/client] [CJS] lib\client.js.map  15.84 kB │ gzip: 5.86 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-agent-loop/client] [CJS] 2 files, total: 24.44 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log/client] [CJS] lib\client.js      5.31 kB │ gzip: 2.45 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log/client] [CJS] lib\client.js.map  9.68 kB │ gzip: 3.49 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-session-log/client] [CJS] 2 files, total: 14.99 kB
+ℹ [@deepseek-ai/dsh-client-ui-context-menu/client] [CJS] lib\client.js      15.78 kB │ gzip: 5.33 kB
+ℹ [@deepseek-ai/dsh-client-ui-context-menu/client] [CJS] lib\client.js.map  31.29 kB │ gzip: 9.12 kB
+ℹ [@deepseek-ai/dsh-client-ui-context-menu/client] [CJS] 2 files, total: 47.06 kB
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run/client] [CJS] lib\client.js      27.94 kB │ gzip: 6.90 kB
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run/client] [CJS] lib\client.js.map  36.64 kB │ gzip: 9.24 kB
+ℹ [@deepseek-ai/dsh-client-ui-workflow-run/client] [CJS] 2 files, total: 64.58 kB
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization/client] [CJS] lib\client.js       9.93 kB │ gzip: 3.17 kB
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization/client] [CJS] lib\client.js.map  12.88 kB │ gzip: 3.92 kB
+ℹ [@deepseek-ai/dsh-client-ui-entry-customization/client] [CJS] 2 files, total: 22.82 kB
+ℹ [@deepseek-ai/dsh-client-ui-jobs/client] [CJS] lib\client.js      31.85 kB │ gzip:  8.80 kB
+ℹ [@deepseek-ai/dsh-client-ui-jobs/client] [CJS] lib\client.js.map  47.47 kB │ gzip: 13.75 kB
+ℹ [@deepseek-ai/dsh-client-ui-jobs/client] [CJS] 2 files, total: 79.32 kB
+ℹ [@deepseek-ai/dsh-session-log-export/client] [CJS] lib\client.js      18.57 kB │ gzip: 5.89 kB
+ℹ [@deepseek-ai/dsh-session-log-export/client] [CJS] lib\client.js.map  35.17 kB │ gzip: 9.76 kB
+ℹ [@deepseek-ai/dsh-session-log-export/client] [CJS] 2 files, total: 53.74 kB
+ℹ [@deepseek-ai/dsh-message-quotes/client] [CJS] lib\client.js      4.04 kB │ gzip: 1.75 kB
+ℹ [@deepseek-ai/dsh-message-quotes/client] [CJS] lib\client.js.map  9.14 kB │ gzip: 2.97 kB
+ℹ [@deepseek-ai/dsh-message-quotes/client] [CJS] 2 files, total: 13.19 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-status/client] [CJS] lib\client.js       9.91 kB │ gzip: 2.99 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-status/client] [CJS] lib\client.js.map  24.43 kB │ gzip: 6.57 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-status/client] [CJS] 2 files, total: 34.35 kB
+ℹ [@deepseek-ai/dsh-client-ui-goal/client] [CJS] lib\client.js      20.49 kB │ gzip: 6.00 kB
+ℹ [@deepseek-ai/dsh-client-ui-goal/client] [CJS] lib\client.js.map  34.45 kB │ gzip: 9.66 kB
+ℹ [@deepseek-ai/dsh-client-ui-goal/client] [CJS] 2 files, total: 54.94 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search/client] [CJS] lib\client.js      46.17 kB │ gzip: 13.99 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search/client] [CJS] lib\client.js.map  77.66 kB │ gzip: 22.11 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-web-search/client] [CJS] 2 files, total: 123.83 kB
+ℹ [@deepseek-ai/dsh-client-ui-layout/client] [CJS] lib\client.js      26.17 kB │ gzip:  7.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-layout/client] [CJS] lib\client.js.map  53.37 kB │ gzip: 15.80 kB
+ℹ [@deepseek-ai/dsh-client-ui-layout/client] [CJS] 2 files, total: 79.54 kB
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback/client] [CJS] lib\client.js      27.77 kB │ gzip:  8.87 kB
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback/client] [CJS] lib\client.js.map  50.00 kB │ gzip: 14.59 kB
+ℹ [@deepseek-ai/dsh-client-ui-message-feedback/client] [CJS] 2 files, total: 77.77 kB
+✔ [@deepseek-ai/dsh-client-ui-settings-shell/client] Rebuilt in 2462ms.
+✔ [@deepseek-ai/dsh-client-ui-settings-session-log/client] Rebuilt in 2529ms.
+✔ [@deepseek-ai/dsh-client-ui-context-menu/client] Rebuilt in 2529ms.
+✔ [@deepseek-ai/dsh-client-ui-settings-agent-loop/client] Rebuilt in 2530ms.
+✔ [@deepseek-ai/dsh-client-ui-workflow-run/client] Rebuilt in 2540ms.
+ℹ [@deepseek-ai/dsh-client-web] lib\index.js              27.74 kB │ gzip:  9.45 kB
+ℹ [@deepseek-ai/dsh-client-web] lib\index.js.map          49.84 kB │ gzip: 15.71 kB
+ℹ [@deepseek-ai/dsh-client-web] lib\base.css               5.10 kB │ gzip:  2.14 kB
+ℹ [@deepseek-ai/dsh-client-web] lib\boot-page.module.css   2.32 kB │ gzip:  0.89 kB
+ℹ [@deepseek-ai/dsh-client-web] 4 files, total: 85.00 kB
+✔ [@deepseek-ai/dsh-client-ui-entry-customization/client] Rebuilt in 2543ms.
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications/client] [CJS] lib\client.js      14.76 kB │ gzip: 5.01 kB
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications/client] [CJS] lib\client.js.map  28.16 kB │ gzip: 8.39 kB
+ℹ [@deepseek-ai/dsh-client-ui-account-notifications/client] [CJS] 2 files, total: 42.92 kB
+ℹ [@deepseek-ai/dsh-client-ui-cordis/client] [CJS] lib\client.js      71.38 kB │ gzip: 16.65 kB
+ℹ [@deepseek-ai/dsh-client-ui-cordis/client] [CJS] lib\client.js.map  85.39 kB │ gzip: 20.10 kB
+ℹ [@deepseek-ai/dsh-client-ui-cordis/client] [CJS] 2 files, total: 156.77 kB
+✔ [@deepseek-ai/dsh-client-ui-jobs/client] Rebuilt in 2560ms.
+✔ [@deepseek-ai/dsh-client-web] Rebuilt in 2586ms.
+✔ [@deepseek-ai/dsh-session-log-export/client] Rebuilt in 2591ms.
+✔ [@deepseek-ai/dsh-message-quotes/client] Rebuilt in 2662ms.
+✔ [@deepseek-ai/dsh-client-ui-session-status/client] Rebuilt in 2663ms.
+✔ [@deepseek-ai/dsh-client-ui-goal/client] Rebuilt in 2665ms.
+✔ [@deepseek-ai/dsh-client-ui-settings-web-search/client] Rebuilt in 2664ms.
+✔ [@deepseek-ai/dsh-client-ui-layout/client] Rebuilt in 2702ms.
+✔ [@deepseek-ai/dsh-client-ui-message-feedback/client] Rebuilt in 2701ms.
+ℹ [@deepseek-ai/dsh-client-ui-approval/client] [CJS] lib\client.js      19.34 kB │ gzip: 6.02 kB
+ℹ [@deepseek-ai/dsh-client-ui-approval/client] [CJS] lib\client.js.map  28.31 kB │ gzip: 8.49 kB
+ℹ [@deepseek-ai/dsh-client-ui-approval/client] [CJS] 2 files, total: 47.65 kB
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+✔ [@deepseek-ai/dsh-client-ui-account-notifications/client] Rebuilt in 2785ms.
+ℹ [@deepseek-ai/dsh-client-ui-settings-general/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+✔ [@deepseek-ai/dsh-client-ui-cordis/client] Rebuilt in 2826ms.
+ℹ [@deepseek-ai/dsh-client-ui-sidebar/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations/client] [CJS] lib\client.js      36.23 kB │ gzip: 12.56 kB
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations/client] [CJS] lib\client.js.map  38.72 kB │ gzip: 13.39 kB
+ℹ [@deepseek-ai/dsh-client-ui-creation-recommendations/client] [CJS] 2 files, total: 74.95 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent/client] [CJS] lib\client.js      45.89 kB │ gzip: 13.62 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent/client] [CJS] lib\client.js.map  63.44 kB │ gzip: 17.41 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-subagent/client] [CJS] 2 files, total: 109.32 kB
+ℹ [@deepseek-ai/dsh-client-ui-subagent/client] [CJS] lib\client.js      64.31 kB │ gzip: 17.03 kB
+ℹ [@deepseek-ai/dsh-client-ui-subagent/client] [CJS] lib\client.js.map  94.72 kB │ gzip: 24.83 kB
+ℹ [@deepseek-ai/dsh-client-ui-subagent/client] [CJS] 2 files, total: 159.03 kB
+✔ [@deepseek-ai/dsh-client-ui-approval/client] Rebuilt in 2940ms.
+ℹ [@deepseek-ai/dsh-client-ui-action-cards/client] [CJS] lib\client.js      18.26 kB │ gzip:  7.28 kB
+ℹ [@deepseek-ai/dsh-client-ui-action-cards/client] [CJS] lib\client.js.map  29.62 kB │ gzip: 10.35 kB
+ℹ [@deepseek-ai/dsh-client-ui-action-cards/client] [CJS] 2 files, total: 47.88 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations/client] [CJS] lib\client.js      21.33 kB │ gzip: 7.48 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations/client] [CJS] lib\client.js.map  26.66 kB │ gzip: 8.76 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-recommendations/client] [CJS] 2 files, total: 47.99 kB
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets/client] [CJS] lib\client.js      40.69 kB │ gzip: 11.52 kB
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets/client] [CJS] lib\client.js.map  63.30 kB │ gzip: 17.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-permission-presets/client] [CJS] 2 files, total: 103.99 kB
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask/client] [CJS] lib\client.js      18.02 kB │ gzip:  6.14 kB
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask/client] [CJS] lib\client.js.map  40.86 kB │ gzip: 12.07 kB
+ℹ [@deepseek-ai/dsh-client-ui-secret-mask/client] [CJS] 2 files, total: 58.88 kB
+✔ [@deepseek-ai/dsh-client-ui-creation-recommendations/client] Rebuilt in 3056ms.
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser/client] [CJS] lib\client.js      50.26 kB │ gzip: 15.05 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser/client] [CJS] lib\client.js.map  86.23 kB │ gzip: 22.61 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-browser/client] [CJS] 2 files, total: 136.49 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar/client] [CJS] lib\client.js      43.97 kB │ gzip: 10.48 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar/client] [CJS] lib\client.js.map  49.72 kB │ gzip: 14.31 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar/client] [CJS] 2 files, total: 93.68 kB
+✔ [@deepseek-ai/dsh-client-ui-settings-subagent/client] Rebuilt in 3081ms.
+ℹ [@deepseek-ai/dsh-client-ui-settings-general/client] [CJS] lib\client.js       87.70 kB │ gzip: 21.29 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-general/client] [CJS] lib\client.js.map  111.75 kB │ gzip: 28.06 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-general/client] [CJS] 2 files, total: 199.46 kB
+✔ [@deepseek-ai/dsh-client-ui-subagent/client] Rebuilt in 3097ms.
+✔ [@deepseek-ai/dsh-client-ui-action-cards/client] Rebuilt in 3141ms.
+✔ [@deepseek-ai/dsh-client-ui-plugin-recommendations/client] Rebuilt in 3142ms.
+✔ [@deepseek-ai/dsh-client-ui-secret-mask/client] Rebuilt in 3273ms.
+✔ [@deepseek-ai/dsh-client-ui-permission-presets/client] Rebuilt in 3277ms.
+ℹ [@deepseek-ai/dsh-cordis-client-runner/client] [CJS] lib\client.js      427.61 kB │ gzip: 65.54 kB
+ℹ [@deepseek-ai/dsh-cordis-client-runner/client] [CJS] lib\client.js.map  572.96 kB │ gzip: 87.05 kB
+ℹ [@deepseek-ai/dsh-cordis-client-runner/client] [CJS] 2 files, total: 1.00 MB
+ℹ [@deepseek-ai/dsh-client-ui-reference/client] [CJS] lib\client.js      20.15 kB │ gzip:  6.64 kB
+ℹ [@deepseek-ai/dsh-client-ui-reference/client] [CJS] lib\client.js.map  54.94 kB │ gzip: 16.14 kB
+ℹ [@deepseek-ai/dsh-client-ui-reference/client] [CJS] 2 files, total: 75.09 kB
+✔ [@deepseek-ai/dsh-client-ui-sidebar/client] Rebuilt in 3315ms.
+✔ [@deepseek-ai/dsh-client-ui-sidebar-browser/client] Rebuilt in 3317ms.
+ℹ [@deepseek-ai/dsh-client-ui-skill/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- fuzzysort
+✔ [@deepseek-ai/dsh-client-ui-settings-general/client] Rebuilt in 3345ms.
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods/client] [CJS] lib\client.js      23.43 kB │ gzip: 5.98 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods/client] [CJS] lib\client.js.map  35.65 kB │ gzip: 8.81 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods/client] [CJS] 2 files, total: 59.08 kB
+ℹ [@deepseek-ai/dsh-client-ui-primitives] lib\index.js      751.86 kB │ gzip: 197.30 kB
+ℹ [@deepseek-ai/dsh-client-ui-primitives] lib\index.js.map  808.14 kB │ gzip: 221.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-primitives] 2 files, total: 1.56 MB
+ℹ [@deepseek-ai/dsh-client-ui-session/client] [CJS] lib\client.js      22.56 kB │ gzip:  6.39 kB
+ℹ [@deepseek-ai/dsh-client-ui-session/client] [CJS] lib\client.js.map  64.32 kB │ gzip: 16.21 kB
+ℹ [@deepseek-ai/dsh-client-ui-session/client] [CJS] 2 files, total: 86.88 kB
+✔ [@deepseek-ai/dsh-client-ui-reference/client] Rebuilt in 3549ms.
+✔ [@deepseek-ai/dsh-cordis-client-runner/client] Rebuilt in 3550ms.
+ℹ [@deepseek-ai/dsh-client-modules/client] [CJS] lib\client.js      31.26 kB │ gzip:  8.30 kB
+ℹ [@deepseek-ai/dsh-client-modules/client] [CJS] lib\client.js.map  84.46 kB │ gzip: 22.34 kB
+ℹ [@deepseek-ai/dsh-client-modules/client] [CJS] 2 files, total: 115.72 kB
+✔ [@deepseek-ai/dsh-client-ui-primitives] Rebuilt in 3641ms.
+ℹ [@deepseek-ai/dsh-client-ui-brand-official/client] [CJS] lib\client.js                               10.48 kB │ gzip:   3.96 kB
+ℹ [@deepseek-ai/dsh-client-ui-brand-official/client] [CJS] lib\assets\breach-atlas-43c5305a3d4d.webp  189.21 kB │ gzip: 189.11 kB
+ℹ [@deepseek-ai/dsh-client-ui-brand-official/client] [CJS] lib\client.js.map                           19.28 kB │ gzip:   6.30 kB
+ℹ [@deepseek-ai/dsh-client-ui-brand-official/client] [CJS] 3 files, total: 218.97 kB
+ℹ [@deepseek-ai/dsh-client-ui-dockkit] lib\index.js      150.51 kB │ gzip: 39.78 kB
+ℹ [@deepseek-ai/dsh-client-ui-dockkit] lib\index.js.map  190.09 kB │ gzip: 49.78 kB
+ℹ [@deepseek-ai/dsh-client-ui-dockkit] 2 files, total: 340.60 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- @xterm/xterm
+- @xterm/addon-fit
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation/client] [CJS] lib\client.js      43.87 kB │ gzip: 13.79 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation/client] [CJS] lib\client.js.map  62.13 kB │ gzip: 18.14 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-cot-translation/client] [CJS] 2 files, total: 106.00 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-panel/client] [CJS] lib\client.js      37.34 kB │ gzip:  9.92 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-panel/client] [CJS] lib\client.js.map  57.79 kB │ gzip: 16.40 kB
+ℹ [@deepseek-ai/dsh-client-ui-session-panel/client] [CJS] 2 files, total: 95.13 kB
+ℹ [@deepseek-ai/dsh-client-ui-skill/client] [CJS] lib\client.js       61.53 kB │ gzip: 17.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-skill/client] [CJS] lib\client.js.map  108.10 kB │ gzip: 28.60 kB
+ℹ [@deepseek-ai/dsh-client-ui-skill/client] [CJS] 2 files, total: 169.63 kB
+✔ [@deepseek-ai/dsh-experimental-client-ui-claude-code-mods/client] Rebuilt in 3762ms.
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse/client] [CJS] lib\client.js      32.71 kB │ gzip:  8.45 kB
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse/client] [CJS] lib\client.js.map  65.80 kB │ gzip: 20.17 kB
+ℹ [@deepseek-ai/dsh-client-ui-directory-picker-browse/client] [CJS] 2 files, total: 98.51 kB
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset/client] [CJS] lib\client.js      146.23 kB │ gzip: 47.17 kB
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset/client] [CJS] lib\client.js.map  208.92 kB │ gzip: 63.53 kB
+ℹ [@deepseek-ai/dsh-client-ui-agent-preset/client] [CJS] 2 files, total: 355.15 kB
+✔ [@deepseek-ai/dsh-client-ui-dockkit] Rebuilt in 3778ms.
+✔ [@deepseek-ai/dsh-client-ui-session/client] Rebuilt in 3782ms.
+ℹ [@deepseek-ai/dsh-api-remotes/client] [CJS] lib\client.js      1.22 MB
+ℹ [@deepseek-ai/dsh-api-remotes/client] [CJS] lib\client.js.map  1.42 MB
+ℹ [@deepseek-ai/dsh-api-remotes/client] [CJS] 2 files, total: 2.64 MB
+✔ [@deepseek-ai/dsh-client-modules/client] Rebuilt in 3831ms.
+ℹ [@deepseek-ai/dsh-api-remote-access/client] [CJS] lib\client.js      15.72 kB │ gzip: 4.21 kB
+ℹ [@deepseek-ai/dsh-api-remote-access/client] [CJS] lib\client.js.map  36.45 kB │ gzip: 9.23 kB
+ℹ [@deepseek-ai/dsh-api-remote-access/client] [CJS] 2 files, total: 52.17 kB
+✔ [@deepseek-ai/dsh-client-ui-brand-official/client] Rebuilt in 3969ms.
+ℹ [@deepseek-ai/dsh-client-hmr/client] [CJS] lib\client.js      17.13 kB │ gzip: 3.67 kB
+ℹ [@deepseek-ai/dsh-client-hmr/client] [CJS] lib\client.js.map  26.38 kB │ gzip: 6.20 kB
+ℹ [@deepseek-ai/dsh-client-hmr/client] [CJS] 2 files, total: 43.51 kB
+✔ [@deepseek-ai/dsh-client-ui-session-panel/client] Rebuilt in 4032ms.
+✔ [@deepseek-ai/dsh-experimental-client-ui-cot-translation/client] Rebuilt in 4032ms.
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+✔ [@deepseek-ai/dsh-client-ui-skill/client] Rebuilt in 4091ms.
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- fuzzysort
+✔ [@deepseek-ai/dsh-client-ui-directory-picker-browse/client] Rebuilt in 4162ms.
+✔ [@deepseek-ai/dsh-api-remotes/client] Rebuilt in 4160ms.
+✔ [@deepseek-ai/dsh-client-ui-agent-preset/client] Rebuilt in 4162ms.
+ℹ [@deepseek-ai/dsh-client-ui-theme/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+✔ [@deepseek-ai/dsh-api-remote-access/client] Rebuilt in 4251ms.
+ℹ [@deepseek-ai/dsh-client-ui-commands/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- fuzzysort
+- clsx
+ℹ [@deepseek-ai/dsh-deepseek-chat-import/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+✔ [@deepseek-ai/dsh-client-hmr/client] Rebuilt in 4268ms.
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- fuzzysort
+- clsx
+ℹ [@deepseek-ai/dsh-client-ui-connector-account/client] [CJS] lib\client.js      26.88 kB │ gzip:  8.02 kB
+ℹ [@deepseek-ai/dsh-client-ui-connector-account/client] [CJS] lib\client.js.map  63.47 kB │ gzip: 17.27 kB
+ℹ [@deepseek-ai/dsh-client-ui-connector-account/client] [CJS] 2 files, total: 90.35 kB
+ℹ [@deepseek-ai/dsh-client-ui-model-selection/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+- fuzzysort
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market/client] [CJS] lib\client.js       94.63 kB │ gzip: 24.72 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market/client] [CJS] lib\client.js.map  124.21 kB │ gzip: 33.45 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-market/client] [CJS] 2 files, total: 218.84 kB
+ℹ [@deepseek-ai/dsh-api-terminal-controller/client] [CJS] lib\client.js      27.77 kB │ gzip:  7.39 kB
+ℹ [@deepseek-ai/dsh-api-terminal-controller/client] [CJS] lib\client.js.map  84.43 kB │ gzip: 21.40 kB
+ℹ [@deepseek-ai/dsh-api-terminal-controller/client] [CJS] 2 files, total: 112.20 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings/client] [CJS] lib\client.js      37.02 kB │ gzip: 10.25 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings/client] [CJS] lib\client.js.map  94.03 kB │ gzip: 24.58 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings/client] [CJS] 2 files, total: 131.05 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input/client] [CJS] lib\client.js      137.62 kB │ gzip: 33.42 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input/client] [CJS] lib\client.js.map  167.42 kB │ gzip: 40.08 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-voice-input/client] [CJS] 2 files, total: 305.05 kB
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app/client] [CJS] lib\client.js      43.85 kB │ gzip: 13.09 kB
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app/client] [CJS] lib\client.js.map  98.36 kB │ gzip: 26.47 kB
+ℹ [@deepseek-ai/dsh-client-ui-open-in-app/client] [CJS] 2 files, total: 142.22 kB
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger/client] [CJS] lib\client.js       44.46 kB │ gzip: 12.49 kB
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger/client] [CJS] lib\client.js.map  106.44 kB │ gzip: 29.25 kB
+ℹ [@deepseek-ai/dsh-client-ui-input-trigger/client] [CJS] 2 files, total: 150.90 kB
+ℹ [@deepseek-ai/dsh-client-connection/client] [CJS] lib\client.browser.js       44.04 kB │ gzip: 12.13 kB
+ℹ [@deepseek-ai/dsh-client-connection/client] [CJS] lib\client.browser.js.map  115.17 kB │ gzip: 30.29 kB
+ℹ [@deepseek-ai/dsh-client-connection/client] [CJS] 2 files, total: 159.21 kB
+ℹ [@deepseek-ai/dsh-client-locale/client] [CJS] lib\client.js       50.57 kB │ gzip: 15.22 kB
+ℹ [@deepseek-ai/dsh-client-locale/client] [CJS] lib\client.js.map  111.44 kB │ gzip: 30.47 kB
+ℹ [@deepseek-ai/dsh-client-locale/client] [CJS] 2 files, total: 162.02 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-actions/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- mime
+ℹ [@deepseek-ai/dsh-client-ui-theme/client] [CJS] lib\client.js      111.69 kB │ gzip: 24.87 kB
+ℹ [@deepseek-ai/dsh-client-ui-theme/client] [CJS] lib\client.js.map  138.31 kB │ gzip: 36.49 kB
+ℹ [@deepseek-ai/dsh-client-ui-theme/client] [CJS] 2 files, total: 250.00 kB
+✔ [@deepseek-ai/dsh-client-ui-connector-account/client] Rebuilt in 4396ms.
+✔ [@deepseek-ai/dsh-client-ui-plugin-market/client] Rebuilt in 4435ms.
+✔ [@deepseek-ai/dsh-api-terminal-controller/client] Rebuilt in 4438ms.
+✔ [@deepseek-ai/dsh-client-ui-settings/client] Rebuilt in 4437ms.
+✔ [@deepseek-ai/dsh-experimental-client-ui-voice-input/client] Rebuilt in 4436ms.
+ℹ [@deepseek-ai/dsh-deepseek-chat-import/client] [CJS] lib\client.js      41.12 kB │ gzip: 11.74 kB
+ℹ [@deepseek-ai/dsh-deepseek-chat-import/client] [CJS] lib\client.js.map  62.59 kB │ gzip: 17.47 kB
+ℹ [@deepseek-ai/dsh-deepseek-chat-import/client] [CJS] 2 files, total: 103.71 kB
+✔ [@deepseek-ai/dsh-client-ui-open-in-app/client] Rebuilt in 4437ms.
+✔ [@deepseek-ai/dsh-client-ui-input-trigger/client] Rebuilt in 4459ms.
+ℹ [@deepseek-ai/dsh-client-ui-commands/client] [CJS] lib\client.js       95.24 kB │ gzip: 26.49 kB
+ℹ [@deepseek-ai/dsh-client-ui-commands/client] [CJS] lib\client.js.map  190.14 kB │ gzip: 49.46 kB
+ℹ [@deepseek-ai/dsh-client-ui-commands/client] [CJS] 2 files, total: 285.38 kB
+✔ [@deepseek-ai/dsh-client-locale/client] Rebuilt in 4555ms.
+✔ [@deepseek-ai/dsh-client-connection/client] Rebuilt in 4555ms.
+ℹ [@deepseek-ai/dsh-api-gateway/client] [CJS] lib\client.browser.js       53.67 kB │ gzip: 12.96 kB
+ℹ [@deepseek-ai/dsh-api-gateway/client] [CJS] lib\client.browser.js.map  153.63 kB │ gzip: 36.50 kB
+ℹ [@deepseek-ai/dsh-api-gateway/client] [CJS] 2 files, total: 207.30 kB
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts/client] [CJS] lib\client.js      110.28 kB │ gzip: 31.89 kB
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts/client] [CJS] lib\client.js.map  140.77 kB │ gzip: 38.63 kB
+ℹ [@deepseek-ai/dsh-client-ui-shortcuts/client] [CJS] 2 files, total: 251.05 kB
+✔ [@deepseek-ai/dsh-client-ui-theme/client] Rebuilt in 4713ms.
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+ℹ [@deepseek-ai/dsh-client-ui-model-selection/client] [CJS] lib\client.js      106.08 kB │ gzip: 28.45 kB
+ℹ [@deepseek-ai/dsh-client-ui-model-selection/client] [CJS] lib\client.js.map  181.88 kB │ gzip: 46.42 kB
+ℹ [@deepseek-ai/dsh-client-ui-model-selection/client] [CJS] 2 files, total: 287.96 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] [CJS] lib\client.js                29.81 kB │ gzip:   9.79 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] [CJS] lib\client.terminal.js.map  515.50 kB │ gzip: 128.95 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] [CJS] lib\client.terminal.js      508.75 kB │ gzip: 127.24 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] [CJS] lib\client.js.map            40.13 kB │ gzip:  12.04 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] [CJS] 4 files, total: 1.09 MB
+✔ [@deepseek-ai/dsh-deepseek-chat-import/client] Rebuilt in 4735ms.
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager/client] [CJS] lib\client.js      404.19 kB │ gzip:  95.36 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager/client] [CJS] lib\client.js.map  517.64 kB │ gzip: 129.47 kB
+ℹ [@deepseek-ai/dsh-client-ui-plugin-manager/client] [CJS] 2 files, total: 921.83 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-actions/client] [CJS] lib\client.js      55.36 kB │ gzip: 16.88 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-actions/client] [CJS] lib\client.js.map  81.00 kB │ gzip: 21.75 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-actions/client] [CJS] 2 files, total: 136.35 kB
+✔ [@deepseek-ai/dsh-client-ui-commands/client] Rebuilt in 4755ms.
+ℹ [@deepseek-ai/dsh-client-ui-workspace/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- fuzzysort
+- clsx
+ℹ [@deepseek-ai/dsh-client-ui-deliverables/client] [CJS] lib\client.js       91.42 kB │ gzip: 22.45 kB
+ℹ [@deepseek-ai/dsh-client-ui-deliverables/client] [CJS] lib\client.js.map  176.85 kB │ gzip: 44.99 kB
+ℹ [@deepseek-ai/dsh-client-ui-deliverables/client] [CJS] 2 files, total: 268.28 kB
+✔ [@deepseek-ai/dsh-client-ui-shortcuts/client] Rebuilt in 4772ms.
+✔ [@deepseek-ai/dsh-api-gateway/client] Rebuilt in 4771ms.
+ℹ [@deepseek-ai/dsh-client-ui-agent-team/client] [CJS] lib\client.js      47.37 kB │ gzip: 14.42 kB
+ℹ [@deepseek-ai/dsh-client-ui-agent-team/client] [CJS] lib\client.js.map  82.99 kB │ gzip: 23.47 kB
+ℹ [@deepseek-ai/dsh-client-ui-agent-team/client] [CJS] 2 files, total: 130.35 kB
+✔ [@deepseek-ai/dsh-client-ui-model-selection/client] Rebuilt in 4802ms.
+ℹ [@deepseek-ai/dsh-client-shortcuts/client] [CJS] lib\client.js      39.28 kB │ gzip: 10.89 kB
+ℹ [@deepseek-ai/dsh-client-shortcuts/client] [CJS] lib\client.js.map  97.66 kB │ gzip: 25.20 kB
+ℹ [@deepseek-ai/dsh-client-shortcuts/client] [CJS] 2 files, total: 136.95 kB
+✔ [@deepseek-ai/dsh-client-ui-sidebar-terminal/client] Rebuilt in 4815ms.
+ℹ [@deepseek-ai/dsh-client-file-upload/client] [CJS] lib\client.js       8.20 kB │ gzip:  2.75 kB
+ℹ [@deepseek-ai/dsh-client-file-upload/client] [CJS] lib\client.js.map  43.26 kB │ gzip: 11.81 kB
+ℹ [@deepseek-ai/dsh-client-file-upload/client] [CJS] 2 files, total: 51.46 kB
+ℹ [@deepseek-ai/dsh-api-workspace-files/client] [CJS] lib\client.js       6.95 kB │ gzip:  2.48 kB
+ℹ [@deepseek-ai/dsh-api-workspace-files/client] [CJS] lib\client.js.map  48.38 kB │ gzip: 13.80 kB
+ℹ [@deepseek-ai/dsh-api-workspace-files/client] [CJS] 2 files, total: 55.33 kB
+✔ [@deepseek-ai/dsh-client-ui-plugin-manager/client] Rebuilt in 4835ms.
+✔ [@deepseek-ai/dsh-client-ui-file-actions/client] Rebuilt in 4837ms.
+✔ [@deepseek-ai/dsh-client-ui-deliverables/client] Rebuilt in 4879ms.
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files/client] [CJS] lib\client.js      110.16 kB │ gzip: 28.88 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files/client] [CJS] lib\client.js.map  245.34 kB │ gzip: 65.21 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-files/client] [CJS] 2 files, total: 355.50 kB
+✔ [@deepseek-ai/dsh-client-ui-agent-team/client] Rebuilt in 4935ms.
+ℹ [@deepseek-ai/dsh-client-ui-file-drag/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- mime
+✔ [@deepseek-ai/dsh-client-shortcuts/client] Rebuilt in 5025ms.
+✔ [@deepseek-ai/dsh-client-file-upload/client] Rebuilt in 5067ms.
+✔ [@deepseek-ai/dsh-api-workspace-files/client] Rebuilt in 5069ms.
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- big.js
+ℹ [@deepseek-ai/dsh-client-ui-user-questions/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+ℹ [@deepseek-ai/dsh-client-remote-connection/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- qrcode.react
+✔ [@deepseek-ai/dsh-client-ui-sidebar-files/client] Rebuilt in 5183ms.
+ℹ [@deepseek-ai/dsh-client-ui-settings-models/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- fuzzysort
+ℹ [@deepseek-ai/dsh-client-ui-workspace/client] [CJS] lib\client.js      258.61 kB │ gzip:  61.98 kB
+ℹ [@deepseek-ai/dsh-client-ui-workspace/client] [CJS] lib\client.js.map  464.56 kB │ gzip: 115.70 kB
+ℹ [@deepseek-ai/dsh-client-ui-workspace/client] [CJS] 2 files, total: 723.17 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-drag/client] [CJS] lib\client.js      48.48 kB │ gzip: 14.78 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-drag/client] [CJS] lib\client.js.map  69.94 kB │ gzip: 18.74 kB
+ℹ [@deepseek-ai/dsh-client-ui-file-drag/client] [CJS] 2 files, total: 118.42 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+- picomatch
+ℹ [@deepseek-ai/dsh-client-ui-plan/client] [CJS] lib\client.js      25.44 kB │ gzip:  8.09 kB
+ℹ [@deepseek-ai/dsh-client-ui-plan/client] [CJS] lib\client.js.map  64.93 kB │ gzip: 18.78 kB
+ℹ [@deepseek-ai/dsh-client-ui-plan/client] [CJS] 2 files, total: 90.37 kB
+ℹ [@deepseek-ai/dsh-client-ui-user-questions/client] [CJS] lib\client.js       74.60 kB │ gzip: 19.82 kB
+ℹ [@deepseek-ai/dsh-client-ui-user-questions/client] [CJS] lib\client.js.map  149.51 kB │ gzip: 40.01 kB
+ℹ [@deepseek-ai/dsh-client-ui-user-questions/client] [CJS] 2 files, total: 224.12 kB
+✔ [@deepseek-ai/dsh-client-ui-workspace/client] Rebuilt in 5278ms.
+ℹ [@deepseek-ai/dsh-cua/client] [CJS] lib\client.js      113.17 kB │ gzip: 29.94 kB
+ℹ [@deepseek-ai/dsh-cua/client] [CJS] lib\client.js.map  158.92 kB │ gzip: 40.90 kB
+ℹ [@deepseek-ai/dsh-cua/client] [CJS] 2 files, total: 272.09 kB
+ℹ [@deepseek-ai/dsh-client-remote-connection/client] [CJS] lib\client.js      105.31 kB │ gzip: 28.37 kB
+ℹ [@deepseek-ai/dsh-client-remote-connection/client] [CJS] lib\client.js.map  175.53 kB │ gzip: 45.16 kB
+ℹ [@deepseek-ai/dsh-client-remote-connection/client] [CJS] 2 files, total: 280.84 kB
+✔ [@deepseek-ai/dsh-client-ui-file-drag/client] Rebuilt in 5286ms.
+✔ [@deepseek-ai/dsh-client-ui-plan/client] Rebuilt in 5312ms.
+ℹ [@deepseek-ai/dsh-experimental-liveshare/client] [CJS] lib\client.js      291.24 kB │ gzip:  64.56 kB
+ℹ [@deepseek-ai/dsh-experimental-liveshare/client] [CJS] lib\client.js.map  476.86 kB │ gzip: 109.37 kB
+ℹ [@deepseek-ai/dsh-experimental-liveshare/client] [CJS] 2 files, total: 768.10 kB
+✔ [@deepseek-ai/dsh-client-ui-user-questions/client] Rebuilt in 5323ms.
+✔ [@deepseek-ai/dsh-cua/client] Rebuilt in 5337ms.
+✔ [@deepseek-ai/dsh-client-remote-connection/client] Rebuilt in 5338ms.
+ℹ [@deepseek-ai/dsh-client-ui-attachment/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+- mime
+✔ [@deepseek-ai/dsh-experimental-liveshare/client] Rebuilt in 5368ms.
+ℹ [@deepseek-ai/dsh-client-ui-settings-models/client] [CJS] lib\client.js      259.74 kB │ gzip:  68.86 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-models/client] [CJS] lib\client.js.map  401.92 kB │ gzip: 108.12 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-models/client] [CJS] 2 files, total: 661.66 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right/client] [CJS] lib\client.js      141.71 kB │ gzip: 37.32 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right/client] [CJS] lib\client.js.map  295.94 kB │ gzip: 77.34 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-right/client] [CJS] 2 files, total: 437.65 kB
+✔ [@deepseek-ai/dsh-client-ui-settings-models/client] Rebuilt in 5390ms.
+✔ [@deepseek-ai/dsh-client-ui-sidebar-right/client] Rebuilt in 5398ms.
+ℹ [@deepseek-ai/dsh-client-ui-attachment/client] [CJS] lib\client.js       75.88 kB │ gzip: 21.30 kB
+ℹ [@deepseek-ai/dsh-client-ui-attachment/client] [CJS] lib\client.js.map  101.46 kB │ gzip: 27.77 kB
+ℹ [@deepseek-ai/dsh-client-ui-attachment/client] [CJS] 2 files, total: 177.34 kB
+✔ [@deepseek-ai/dsh-client-ui-attachment/client] Rebuilt in 5443ms.
+ℹ [@deepseek-ai/dsh-client-ui-tool/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+ℹ [@deepseek-ai/dsh-experimental-inspector/client] [CJS] lib\client.js            85.88 kB │ gzip: 20.15 kB
+ℹ [@deepseek-ai/dsh-experimental-inspector/client] [CJS] lib\client.js.map       224.27 kB │ gzip: 46.47 kB
+ℹ [@deepseek-ai/dsh-experimental-inspector/client] [CJS] lib\client.page.js.map   12.97 kB │ gzip:  4.38 kB
+ℹ [@deepseek-ai/dsh-experimental-inspector/client] [CJS] lib\client.page.js        8.56 kB │ gzip:  3.36 kB
+ℹ [@deepseek-ai/dsh-experimental-inspector/client] [CJS] 4 files, total: 331.69 kB
+ℹ [@deepseek-ai/dsh-client-ui-renderer/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- use-sync-external-store
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+- fuzzysort
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats/client] [CJS] lib\client.js      210.34 kB │ gzip: 54.12 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats/client] [CJS] lib\client.js.map  350.70 kB │ gzip: 89.84 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-stats/client] [CJS] 2 files, total: 561.03 kB
+✔ [@deepseek-ai/dsh-experimental-inspector/client] Rebuilt in 5732ms.
+ℹ [@deepseek-ai/dsh-client-ui-tool/client] [CJS] lib\client.js      166.32 kB │ gzip: 38.32 kB
+ℹ [@deepseek-ai/dsh-client-ui-tool/client] [CJS] lib\client.js.map  353.08 kB │ gzip: 91.50 kB
+ℹ [@deepseek-ai/dsh-client-ui-tool/client] [CJS] 2 files, total: 519.40 kB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge/client] [CJS] lib\client.js      1.22 MB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge/client] [CJS] lib\client.js.map  1.67 MB
+ℹ [@deepseek-ai/dsh-experimental-client-ui-forge/client] [CJS] 2 files, total: 2.89 MB
+✔ [@deepseek-ai/dsh-experimental-client-ui-stats/client] Rebuilt in 5843ms.
+ℹ [@deepseek-ai/dsh-client-ui-renderer/client] [CJS] lib\client.js       59.66 kB │ gzip: 13.41 kB
+ℹ [@deepseek-ai/dsh-client-ui-renderer/client] [CJS] lib\client.js.map  135.21 kB │ gzip: 33.71 kB
+ℹ [@deepseek-ai/dsh-client-ui-renderer/client] [CJS] 2 files, total: 194.86 kB
+✔ [@deepseek-ai/dsh-client-ui-tool/client] Rebuilt in 5954ms.
+✔ [@deepseek-ai/dsh-experimental-client-ui-forge/client] Rebuilt in 5953ms.
+✔ [@deepseek-ai/dsh-client-ui-renderer/client] Rebuilt in 5962ms.
+ℹ [@deepseek-ai/dsh-client-ui-schedule/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- jsbi
+- @js-temporal/polyfill
+- rrule
+- clsx
+- fuzzysort
+ℹ [@deepseek-ai/dsh-experimental-session-inspector/client] [CJS] lib\client.js      130.85 kB │ gzip: 36.60 kB
+ℹ [@deepseek-ai/dsh-experimental-session-inspector/client] [CJS] lib\client.js.map  238.08 kB │ gzip: 62.19 kB
+ℹ [@deepseek-ai/dsh-experimental-session-inspector/client] [CJS] 2 files, total: 368.93 kB
+✔ [@deepseek-ai/dsh-experimental-session-inspector/client] Rebuilt in 6598ms.
+ℹ [@deepseek-ai/dsh-timeline/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- d3-array
+- d3-time
+ℹ [@deepseek-ai/dsh-client-ui-trajectory/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- diff
+ℹ [@deepseek-ai/dsh-client-ui-conversation/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- lexical
+- @lexical/selection
+- @lexical/utils
+- @lexical/extension
+- @lexical/html
+- @lexical/clipboard
+- @lexical/plain-text
+- @lexical/history
+- clsx
+- @lexical/text
+ℹ [@deepseek-ai/dsh-client-ui-schedule/client] [CJS] lib\client.js      643.47 kB │ gzip: 164.38 kB
+ℹ [@deepseek-ai/dsh-client-ui-schedule/client] [CJS] lib\client.js.map  993.80 kB │ gzip: 254.28 kB
+ℹ [@deepseek-ai/dsh-client-ui-schedule/client] [CJS] 2 files, total: 1.64 MB
+ℹ [@deepseek-ai/dsh-timeline/client] [CJS] lib\client.js      271.38 kB │ gzip: 69.86 kB
+ℹ [@deepseek-ai/dsh-timeline/client] [CJS] lib\client.js.map  357.18 kB │ gzip: 90.17 kB
+ℹ [@deepseek-ai/dsh-timeline/client] [CJS] 2 files, total: 628.55 kB
+✔ [@deepseek-ai/dsh-client-ui-schedule/client] Rebuilt in 6692ms.
+✔ [@deepseek-ai/dsh-timeline/client] Rebuilt in 6702ms.
+ℹ [@deepseek-ai/dsh-client-ui-trajectory/client] [CJS] lib\client.js      383.43 kB │ gzip:  83.98 kB
+ℹ [@deepseek-ai/dsh-client-ui-trajectory/client] [CJS] lib\client.js.map  592.49 kB │ gzip: 133.39 kB
+ℹ [@deepseek-ai/dsh-client-ui-trajectory/client] [CJS] 2 files, total: 975.92 kB
+ℹ [@deepseek-ai/dsh-client-ui-conversation/client] [CJS] lib\client.js      733.35 kB │ gzip: 195.10 kB
+ℹ [@deepseek-ai/dsh-client-ui-conversation/client] [CJS] lib\client.js.map    1.31 MB
+ℹ [@deepseek-ai/dsh-client-ui-conversation/client] [CJS] 2 files, total: 2.04 MB
+✔ [@deepseek-ai/dsh-client-ui-trajectory/client] Rebuilt in 6732ms.
+✔ [@deepseek-ai/dsh-client-ui-conversation/client] Rebuilt in 6733ms.
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\client.js                                             183.40 kB │ gzip:  50.86 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-welcome-8bee260fc9a4.webp           415.12 kB │ gzip: 414.65 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-welcome-dark-1bdaf68d0d0a.webp      408.09 kB │ gzip: 407.60 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-welcome-zh-9a237747664d.webp        392.68 kB │ gzip: 392.23 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-welcome-zh-dark-6c914dc6013e.webp   390.10 kB │ gzip: 389.64 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\client.js.map                                         267.84 kB │ gzip:  71.31 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-recharge-zh-dark-5289932ad3f8.webp  224.76 kB │ gzip: 224.84 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-recharge-dark-9878e7197bac.webp     206.79 kB │ gzip: 206.83 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-recharge-9a85d64a2d3b.webp          182.36 kB │ gzip: 182.32 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-recharge-zh-aec6cd5fc265.webp       180.36 kB │ gzip: 180.38 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-office-8ca45c77307a.svg               0.87 kB │ gzip:   0.45 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-standard-13b8aa0232ab.svg             0.87 kB │ gzip:   0.39 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-detailed-0e44397e280d.svg             0.64 kB │ gzip:   0.34 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-compact-4d29ad212f3b.svg              0.53 kB │ gzip:   0.33 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-code-130f4f9f819c.svg                 0.48 kB │ gzip:   0.28 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] lib\assets\onboarding-back-04427ce3e26c.svg                 0.34 kB │ gzip:   0.26 kB
+ℹ [@deepseek-ai/dsh-client-ui-settings-account/client] [CJS] 16 files, total: 2.86 MB
+✔ [@deepseek-ai/dsh-client-ui-settings-account/client] Rebuilt in 6783ms.
+ℹ [@deepseek-ai/dsh-api-session-controller/client] [CJS] lib\client.js      112.43 kB │ gzip:  26.20 kB
+ℹ [@deepseek-ai/dsh-api-session-controller/client] [CJS] lib\client.js.map  415.10 kB │ gzip: 107.78 kB
+ℹ [@deepseek-ai/dsh-api-session-controller/client] [CJS] 2 files, total: 527.53 kB
+✔ [@deepseek-ai/dsh-api-session-controller/client] Rebuilt in 8963ms.
+ℹ [@deepseek-ai/dsh-client-ui-chat/client] [CJS] lib\client.js                                 527.56 kB │ gzip: 124.64 kB
+ℹ [@deepseek-ai/dsh-client-ui-chat/client] [CJS] lib\client.js.map                               1.01 MB
+ℹ [@deepseek-ai/dsh-client-ui-chat/client] [CJS] lib\assets\running-whale@2x-06738fa29b2f.png   21.63 kB │ gzip:  19.55 kB
+ℹ [@deepseek-ai/dsh-client-ui-chat/client] [CJS] 3 files, total: 1.56 MB
+✔ [@deepseek-ai/dsh-client-ui-chat/client] Rebuilt in 9028ms.
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] Hint: consider adding deps.onlyBundle option to avoid unintended bundling of dependencies, or set deps.onlyBundle: false to disable this hint.
+See more at https://tsdown.dev/options/dependencies#deps-onlybundle
+Detected dependencies in bundle:
+- clsx
+- dompurify
+- lodash
+- numeral
+- dayjs
+- tiny-emitter
+- @fortune-sheet/formula-parser
+- @formulajs/formulajs
+- jstat
+- bessel
+- uuid
+- @fortune-sheet/core
+- immer
+- regenerator-runtime
+- @fortune-sheet/react
+- yaml
+- pdfjs-dist
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] [CJS] lib\client.js                         190.16 kB │ gzip: 53.89 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] [CJS] lib\client.pdf.js                       6.85 MB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] [CJS] lib\client.excel.js                     5.61 MB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] [CJS] lib\client.excel.js.map                 5.07 MB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] [CJS] lib\client.pdf.js.map                   1.28 MB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] [CJS] lib\client.js.map                     360.60 kB │ gzip: 97.16 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] [CJS] lib\client.frontmatter-fields.js.map  294.39 kB │ gzip: 61.29 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] [CJS] lib\client.frontmatter-fields.js      136.28 kB │ gzip: 35.47 kB
+ℹ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] [CJS] 8 files, total: 19.79 MB
+✔ [@deepseek-ai/dsh-client-ui-sidebar-documentpreview/client] Rebuilt in 9281ms.
+DevTools npm 1.0.1638082: 768 files, 22774688 bytes
+dev-web: watching 98 dsh.client plugin packages and 5 statically linked library packages (polling 500ms), plus tsc -b tsconfig.client.json and the @deepseek-ai/dsh-web-frontend dist build, serving through dsh web:
+  packages/api/gateway
+  packages/api/job-controller
+  packages/api/remote-access
+  packages/api/remotes
+  packages/api/session-controller
+  packages/api/terminal-controller
+  packages/api/workspace-controller
+  packages/api/workspace-files
+  packages/client/config
+  packages/client/connection
+  packages/client/file-upload
+  packages/client/hmr
+  packages/client/locale
+  packages/client/modules
+  packages/client/product-analytics
+  packages/client/remote-connection
+  packages/client/resources
+  packages/client/script-realm-iframe
+  packages/client/script-realm
+  packages/client/shortcuts
+  packages/client/ui-account-notifications
+  packages/client/ui-action-cards
+  packages/client/ui-agent-preset
+  packages/client/ui-agent-team
+  packages/client/ui-approval
+  packages/client/ui-attachment
+  packages/client/ui-brand-official
+  packages/client/ui-chat
+  packages/client/ui-commands
+  packages/client/ui-connector-account
+  packages/client/ui-context-menu
+  packages/client/ui-conversation
+  packages/client/ui-creation-recommendations
+  packages/client/ui-deliverables
+  packages/client/ui-directory-picker-browse
+  packages/client/ui-directory-picker-native
+  packages/client/ui-entry-customization
+  packages/client/ui-file-actions
+  packages/client/ui-file-drag
+  packages/client/ui-goal
+  packages/client/ui-input-trigger
+  packages/client/ui-jobs
+  packages/client/ui-layout
+  packages/client/ui-message-feedback
+  packages/client/ui-model-selection
+  packages/client/ui-open-in-app
+  packages/client/ui-permission-presets
+  packages/client/ui-plan
+  packages/client/ui-plugin-manager
+  packages/client/ui-plugin-market
+  packages/client/ui-plugin-recommendations
+  packages/client/ui-reference
+  packages/client/ui-renderer
+  packages/client/ui-schedule
+  packages/client/ui-secret-mask
+  packages/client/ui-session-panel
+  packages/client/ui-session-status
+  packages/client/ui-session
+  packages/client/ui-settings-account
+  packages/client/ui-settings-agent-loop
+  packages/client/ui-settings-general
+  packages/client/ui-settings-models
+  packages/client/ui-settings-session-log
+  packages/client/ui-settings-shell
+  packages/client/ui-settings-subagent
+  packages/client/ui-settings-web-search
+  packages/client/ui-settings
+  packages/client/ui-shortcuts
+  packages/client/ui-sidebar-browser
+  packages/client/ui-sidebar-documentpreview
+  packages/client/ui-sidebar-files
+  packages/client/ui-sidebar-right
+  packages/client/ui-sidebar-terminal
+  packages/client/ui-sidebar
+  packages/client/ui-skill
+  packages/client/ui-subagent
+  packages/client/ui-theme
+  packages/client/ui-tool
+  packages/client/ui-trajectory
+  packages/client/ui-user-questions
+  packages/client/ui-workflow-run
+  packages/client/ui-workspace
+  packages/experimental/client-ui-claude-code-mods
+  packages/experimental/client-ui-cot-translation
+  packages/experimental/client-ui-forge
+  packages/experimental/client-ui-stats
+  packages/experimental/client-ui-voice-input
+  packages/experimental/cua
+  packages/experimental/deepseek-chat-import
+  packages/experimental/inspector
+  packages/experimental/liveshare
+  packages/experimental/session-inspector
+  packages/experimental/timeline
+  packages/extensions/cordis-client-runner
+  packages/extensions/ui-cordis
+  packages/session-query/session-log-export
+  packages/session/message-quotes
+  packages/typert/registry
+  packages/client/store
+  packages/client/ui-dockkit
+  packages/client/ui-primitives
+  packages/client/ui-slots
+  packages/client/web
+native/system/packages/darwin-arm64      | [WARN] Unsupported platform: wanted: {"cpu":["arm64"],"os":["darwin"],"libc":["any"]} (current: {"os":"win32","cpu":"x64","libc":"unknown"})
+native/system/packages/darwin-x64        | [WARN] Unsupported platform: wanted: {"cpu":["x64"],"os":["darwin"],"libc":["any"]} (current: {"os":"win32","cpu":"x64","libc":"unknown"})
+native/system/packages/linux-arm64       | [WARN] Unsupported platform: wanted: {"cpu":["arm64"],"os":["linux"],"libc":["any"]} (current: {"os":"win32","cpu":"x64","libc":"unknown"})
+native/system/packages/linux-x64         | [WARN] Unsupported platform: wanted: {"cpu":["x64"],"os":["linux"],"libc":["any"]} (current: {"os":"win32","cpu":"x64","libc":"unknown"})
+packages/experimental/cua-macos          | [WARN] Unsupported platform: wanted: {"cpu":["any"],"os":["darwin"],"libc":["any"]} (current: {"os":"win32","cpu":"x64","libc":"unknown"})
+vite v6.4.3 building for production...
+
+watching for file changes...
+
+build started...
+transforming...
+✓ 488 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                 1.01 kB │ gzip:   0.45 kB
+dist/assets/fonts/Montserrat-OFL.txt                            4.40 kB │ gzip:   1.98 kB
+dist/assets/fonts/KaTeX_Size4-Regular-Dl5lxZxV.woff2            4.93 kB
+dist/assets/fonts/KaTeX_Size2-Regular-Dy4dx90m.woff2            5.21 kB
+dist/assets/fonts/KaTeX_Size1-Regular-mCD8mA8B.woff2            5.47 kB
+dist/assets/fonts/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2      6.91 kB
+dist/assets/fonts/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2         6.91 kB
+dist/assets/fonts/KaTeX_Script-Regular-D3wIWfF6.woff2           9.64 kB
+dist/assets/fonts/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2       10.34 kB
+dist/assets/fonts/KaTeX_Fraktur-Regular-CTYiF6lA.woff2         11.32 kB
+dist/assets/fonts/KaTeX_Fraktur-Bold-CL6g_b3V.woff2            11.35 kB
+dist/assets/fonts/KaTeX_SansSerif-Italic-C3H0VqGB.woff2        12.03 kB
+dist/assets/fonts/KaTeX_SansSerif-Bold-D1sUS0GD.woff2          12.22 kB
+dist/assets/fonts/KaTeX_Typewriter-Regular-CO6r4hn1.woff2      13.57 kB
+dist/assets/fonts/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2         16.40 kB
+dist/assets/fonts/KaTeX_Math-Italic-t53AETM-.woff2             16.44 kB
+dist/assets/fonts/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2         16.78 kB
+dist/assets/fonts/KaTeX_Main-Italic-NWA7e6Wa.woff2             16.99 kB
+dist/assets/fonts/KaTeX_Main-Bold-Cx986IdX.woff2               25.32 kB
+dist/assets/fonts/KaTeX_Main-Regular-B22Nviop.woff2            26.27 kB
+dist/assets/fonts/KaTeX_AMS-Regular-BQhdFMY1.woff2             28.08 kB
+dist/assets/fonts/montserrat-light-Cvd2VjE_.woff2              61.55 kB
+dist/assets/fonts/montserrat-regular-DYep38cA.woff2            62.01 kB
+dist/assets/fonts/montserrat-medium-B4OyO9CN.woff2             62.15 kB
+dist/preview/worker-c05XtfQl.js                               311.84 kB
+dist/assets/index-B_7bmv2h.css                                  4.19 kB │ gzip:   1.46 kB
+dist/assets/vendor-DV2921Zo.css                                27.31 kB │ gzip:   7.54 kB
+dist/assets/langs/html-derivative-DOyKdj44.js                   0.89 kB │ gzip:   0.49 kB │ map:     1.45 kB
+dist/assets/langs/csv-fuZLfV_i.js                               1.18 kB │ gzip:   0.41 kB │ map:     2.02 kB
+dist/assets/langs/dotenv-Da5cRb03.js                            1.47 kB │ gzip:   0.57 kB │ map:     2.36 kB
+dist/assets/langs/ini-BEwlwnbL.js                               1.57 kB │ gzip:   0.53 kB │ map:     2.50 kB
+dist/assets/langs/diff-D97Zzqfu.js                              2.61 kB │ gzip:   0.73 kB │ map:     3.89 kB
+dist/assets/langs/log-2UxHyX5q.js                               2.89 kB │ gzip:   0.94 kB │ map:     4.38 kB
+dist/assets/langs/http-Bb9VPS-G.js                              4.48 kB │ gzip:   1.11 kB │ map:     6.71 kB
+dist/assets/langs/bibtex-CHM0blh-.js                            4.84 kB │ gzip:   0.87 kB │ map:     7.06 kB
+dist/assets/langs/xml-sdJ4AIDG.js                               5.43 kB │ gzip:   1.25 kB │ map:     7.87 kB
+dist/assets/langs/vb-Cu-pLBUe.js                                6.12 kB │ gzip:   2.36 kB │ map:     8.04 kB
+dist/assets/langs/verilog-nZwndyjY.js                           6.45 kB │ gzip:   1.96 kB │ map:     8.59 kB
+dist/assets/langs/clojure-P80f7IUj.js                           6.46 kB │ gzip:   1.45 kB │ map:     9.32 kB
+dist/assets/langs/toml-vGWfd6FD.js                              6.47 kB │ gzip:   1.32 kB │ map:     9.50 kB
+dist/assets/langs/proto-C7zT0LnQ.js                             6.59 kB │ gzip:   1.45 kB │ map:     9.94 kB
+dist/assets/langs/r-Cf5RLm7j.js                                 6.77 kB │ gzip:   1.87 kB │ map:    10.43 kB
+dist/assets/langs/dart-bE4Kk8sk.js                              8.67 kB │ gzip:   2.04 kB │ map:    12.68 kB
+dist/assets/langs/kotlin-BdnUsdx6.js                            8.83 kB │ gzip:   2.16 kB │ map:    12.81 kB
+dist/assets/langs/make-CHLpvVh8.js                              9.00 kB │ gzip:   1.80 kB │ map:    12.89 kB
+dist/assets/langs/cmake-D1j8_8rp.js                             9.90 kB │ gzip:   3.41 kB │ map:    11.30 kB
+dist/assets/langs/hcl-BWvSN4gD.js                              10.09 kB │ gzip:   1.97 kB │ map:    14.82 kB
+dist/assets/langs/yaml-Buea-lGh.js                             10.55 kB │ gzip:   2.30 kB │ map:    14.93 kB
+dist/assets/langs/rst-DzxI34OO.js                              10.56 kB │ gzip:   2.39 kB │ map:    15.59 kB
+dist/assets/langs/bat-CickPsom.js                              12.94 kB │ gzip:   3.26 kB │ map:    17.44 kB
+dist/assets/langs/fish-BvzEVeQv.js                             13.08 kB │ gzip:   1.77 kB │ map:    16.89 kB
+dist/assets/langs/rust-B1yitclQ.js                             15.11 kB │ gzip:   2.75 kB │ map:    21.49 kB
+dist/assets/langs/nix-CwoSXNpI.js                              15.55 kB │ gzip:   2.52 kB │ map:    22.92 kB
+dist/assets/langs/lua-BaeVxFsk.js                              15.58 kB │ gzip:   3.20 kB │ map:    22.14 kB
+dist/assets/langs/elixir-CvYZzuDY.js                           16.37 kB │ gzip:   2.83 kB │ map:    23.17 kB
+dist/assets/langs/groovy-gcz8RCvz.js                           19.22 kB │ gzip:   3.63 kB │ map:    27.56 kB
+dist/assets/langs/powershell-BmBUJMz7.js                       20.21 kB │ gzip:   4.11 kB │ map:    26.64 kB
+dist/preview/bootstrap-DfUsa8G4.js                             22.44 kB │ gzip:   7.50 kB │ map:    66.35 kB
+dist/assets/langs/sql-CRqJ_cUM.js                              23.47 kB │ gzip:   7.46 kB │ map:    27.96 kB
+dist/assets/langs/svelte-BoI2mSeS.js                           24.65 kB │ gzip:   4.80 kB │ map:    34.75 kB
+dist/assets/langs/vue-DDAm5nGx.js                              24.98 kB │ gzip:   3.08 kB │ map:    37.40 kB
+dist/assets/langs/fsharp-CXgrBDvD.js                           25.35 kB │ gzip:   4.16 kB │ map:    35.89 kB
+dist/assets/langs/system-verilog-0hqHdDBg.js                   26.61 kB │ gzip:   4.92 kB │ map:    36.52 kB
+dist/assets/langs/scss-D5BDwBP9.js                             27.25 kB │ gzip:   4.24 kB │ map:    38.35 kB
+dist/assets/langs/java-CylS5w8V.js                             27.26 kB │ gzip:   4.30 kB │ map:    38.66 kB
+dist/assets/langs/scala-CqE71os6.js                            28.93 kB │ gzip:   3.98 kB │ map:    40.15 kB
+dist/assets/langs/julia-BfSmLjIk.js                            31.07 kB │ gzip:   4.35 kB │ map:    40.58 kB
+dist/assets/langs/erlang-DsQrWhSR.js                           37.52 kB │ gzip:   4.44 kB │ map:    51.57 kB
+dist/assets/langs/haskell-Df6bDoY_.js                          41.54 kB │ gzip:   6.47 kB │ map:    57.88 kB
+dist/assets/langs/perl-DsWkoyyU.js                             43.20 kB │ gzip:   4.71 kB │ map:    60.77 kB
+dist/assets/langs/go-C27-OAKa.js                               46.86 kB │ gzip:   5.22 kB │ map:    66.63 kB
+dist/assets/langs/css-CLj8gQPS.js                              49.08 kB │ gzip:  11.90 kB │ map:    60.67 kB
+dist/assets/langs/ruby-BL121azy.js                             54.75 kB │ gzip:   7.22 kB │ map:    78.44 kB
+dist/assets/langs/html-fwsONPVS.js                             57.29 kB │ gzip:  11.73 kB │ map:    73.02 kB
+dist/assets/langs/markdown-Cvjx9yec.js                         59.38 kB │ gzip:   5.68 kB │ map:    82.36 kB
+dist/assets/langs/python-B6aJPvgy.js                           70.00 kB │ gzip:   9.17 kB │ map:    95.27 kB
+dist/assets/langs/c-BIGW1oBm.js                                72.15 kB │ gzip:  10.54 kB │ map:    95.41 kB
+dist/assets/langs/latex-B2nUCzCX.js                            82.53 kB │ gzip:   9.48 kB │ map:   113.26 kB
+dist/assets/langs/swift-C2oV4EkX.js                            87.27 kB │ gzip:  14.87 kB │ map:   115.31 kB
+dist/assets/langs/csharp-DSvCPggb.js                           90.23 kB │ gzip:  10.79 kB │ map:   126.38 kB
+dist/assets/langs/less-B1dDrJ26.js                             97.68 kB │ gzip:  14.74 kB │ map:   131.88 kB
+dist/assets/langs/php-Vo75LlsP.js                             113.14 kB │ gzip:  28.79 kB │ map:   142.07 kB
+dist/assets/langs/asciidoc-CSVQ5wI8.js                        136.10 kB │ gzip:   9.54 kB │ map:   195.25 kB
+dist/assets/langs/mdx-Cmh6b_Ma.js                             136.16 kB │ gzip:  23.39 kB │ map:   176.75 kB
+dist/assets/langs/javascript-DI5JR1nB.js                      174.87 kB │ gzip:  16.55 kB │ map:   236.10 kB
+dist/assets/langs/graphql-D8p7UdAW.js                         371.26 kB │ gzip:  34.49 kB │ map:   500.99 kB
+dist/assets/vendor-BbxlSmxu.js                                742.38 kB │ gzip: 180.18 kB │ map: 2,521.43 kB
+dist/assets/langs/cpp-DddhVWhK.js                             797.00 kB │ gzip:  55.62 kB │ map: 1,034.48 kB
+dist/assets/index-BLCQQYnd.js                               1,216.59 kB │ gzip: 349.60 kB │ map: 8,852.01 kB
+built in 6033ms.
+dsh web: http://127.0.0.1:3080/?token=NQKSgR8rFGs57yD0tYqxgT68a5s0H4TgAaXeHrVpIKc
+
+14:04:46 - Found 0 errors. Watching for file changes.
+D:\AIproject\deepseek-harness-master\apps\web:
+[ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL] @deepseek-ai/dsh-web-frontend@0.2.3-alpha.2 watch: `vite build --watch --no-emptyOutDir`
+Exit status 4294967295
