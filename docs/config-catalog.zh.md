@@ -735,11 +735,11 @@ export interface Config {
 ## `@deepseek-ai/dsh-client-ui-settings-account`
 
 - `refs`: `Volatile` (`@deepseek-ai/cordis`)
-- `source`: [`packages/client/ui-settings-account/src/index.ts:9`](../packages/client/ui-settings-account/src/index.ts)
+- `source`: [`packages/client/ui-settings-account/src/index.ts:14`](../packages/client/ui-settings-account/src/index.ts)
 
 ```ts config-catalog
 /** Public contact options and live device-local onboarding progress. */
-export interface Config extends ContactConfig {
+export interface Config extends ContactConfig, LoginRedirectConfig {
   /** Onboarding progress format version. */
   version: Volatile<1>
   /** Last accepted onboarding page. */
@@ -762,6 +762,12 @@ export interface ContactConfig {
   contactFormUrl: string
   /** Questionnaire source option; empty until Harness is supported by the form. */
   contactSource: string
+}
+
+/** Account sign-in redirect options projected into the page bootstrap. */
+export interface LoginRedirectConfig {
+  /** Absolute HTTP(S) destination, or empty to use built-in browser authorization. */
+  loginRedirectUrl: string
 }
 
 /** Persisted steps; a native top-up page leaves the durable step at credit. */
@@ -1088,11 +1094,13 @@ export interface Config extends CuaConfig {
 ## `@deepseek-ai/dsh-deepseek-account`
 
 - `inject`: `credentials` · `authorization`
-- `source`: [`packages/account/deepseek-account/src/index.ts:39`](../packages/account/deepseek-account/src/index.ts)
+- `source`: [`packages/account/deepseek-account/src/index.ts:40`](../packages/account/deepseek-account/src/index.ts)
 
 ```ts config-catalog
 /** Deployment-specific platform and request deadlines. */
 export interface Config {
+  /** Browser authorization and code-exchange provider. */
+  authorizationProvider?: 'deepseek' | 'ctids'
   /** Platform origin serving auth-api and browser pages. */
   platformOrigin?: string
   /** Harness API origin for account notifications. */
@@ -1123,6 +1131,22 @@ export interface Config {
   logoutRetryDelayMs?: number
   /** Upper bound for the entire local attempt, even if the server advertises a longer TTL. */
   attemptTimeoutMs?: number
+  /** CTIDS API base URL serving the single-sign-on exchange endpoint. */
+  ctidsApiBaseUrl?: string
+  /** CTIDS browser application base URL serving /login and /sso. */
+  ctidsLoginAuthorizationUrl?: string
+  /** Allow the CTIDS browser login application to use HTTP in an explicitly trusted test deployment. */
+  ctidsAllowInsecureLoginHttp?: boolean
+  /** CTIDS registered authorization callback path. */
+  ctidsLoginAuthorizationRedirectUri?: string
+  /** CTIDS OAuth response and grant type. */
+  ctidsAuthorizeResponseType?: string
+  /** CTIDS OAuth state expected at the registered callback. */
+  ctidsAuthorizeState?: string
+  /** CTIDS business application identity. */
+  ctidsBusinessAppId?: string
+  /** CTIDS frontend client type submitted during code exchange. */
+  ctidsFrontendType?: number
 }
 ```
 <!-- END GENERATED config-catalog:@deepseek-ai/dsh-deepseek-account -->

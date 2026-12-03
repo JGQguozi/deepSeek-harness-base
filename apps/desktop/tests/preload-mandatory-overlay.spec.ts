@@ -30,6 +30,7 @@ function setup() {
   vi.spyOn(dom.window.document, 'readyState', 'get').mockReturnValue('complete')
   const shadow = vi.spyOn(dom.window.HTMLElement.prototype, 'attachShadow')
   installMandatoryUpdateOverlay()
+  const initialInvocations = [...ipc.invoke.mock.calls]
   const publish = ipc.on.mock.calls.find(([name]) => name === MANDATORY_IPC.state)![1] as
     (event: unknown, state: MandatoryUpdateView) => void
   const view: MandatoryUpdateView = { locale: resolveDesktopLocale('zh-CN'), policy: { blocking: true, checking: false },
@@ -44,8 +45,13 @@ function setup() {
   const focus = vi.spyOn(frame, 'focus').mockImplementation(() => {})
   frame.dispatchEvent(new dom.window.Event('load'))
   expect(post).toHaveBeenCalledWith({ type: 'dsh-mandatory-connect' }, 'dsh-app://shell', [channel.port2])
-  return { publish, view, root, frame, focus, host: root.host as HTMLElement }
+  return { publish, view, root, frame, focus, host: root.host as HTMLElement, initialInvocations }
 }
+
+it('waits for main-process state instead of probing an optional policy handler', () => {
+  const f = setup()
+  expect(f.initialInvocations).toEqual([])
+})
 
 it('uses an in-page frame below the caption and reuses it on updates', () => {
   const f = setup()

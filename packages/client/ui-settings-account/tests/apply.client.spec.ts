@@ -17,10 +17,12 @@ import { DeveloperToolsSettingsSchema as SettingsConfig } from '../../ui-setting
 import type { DesktopOnboardingInjected } from '../src/client/DesktopOnboardingEntry.tsx'
 import type { AccountSectionInjected } from '../src/client/AccountSection.tsx'
 import { CONTACT_CONFIG_GLOBAL } from '../src/contact-config.ts'
+import { LOGIN_REDIRECT_CONFIG_GLOBAL } from '../src/login-redirect-config.ts'
 import { AccountPlatformHost } from '../src/client/AccountPlatformHost.tsx'
 import type { AccountPlatformHostInjected } from '../src/client/AccountPlatformHost.tsx'
 import { AccountQuotaNotice } from '../src/client/AccountQuotaNotice.tsx'
 import type { AccountQuotaNoticeInjected } from '../src/client/AccountQuotaNotice.tsx'
+import { CTIDS_USER_STORAGE_KEY } from '../src/client/ctids-user-storage.ts'
 
 const it = createClientTest({ roster: webApp })
 const withoutAccountAccess = createClientTest({ roster: webApp }, { access: action => action !== 'account/watch' })
@@ -76,6 +78,33 @@ withoutAccountAccess('opens no account stream and registers no account surface w
   expect(quotaNoticeEntry(c)).toBeUndefined()
   expect(c.ctx.slots.entries('settings.models.sign-in')).toHaveLength(0)
   expect(c.ctx.slots.entries('settings.section').some(entry => entry.options.id === 'account')).toBe(false)
+}, 60_000)
+
+it('publishes the CTIDS nickname and avatar while storing its user object, then clears it after sign-out', async ({ start }) => {
+  localStorage.removeItem(CTIDS_USER_STORAGE_KEY)
+  onTestFinished(() => { localStorage.removeItem(CTIDS_USER_STORAGE_KEY) })
+  const c = await start()
+  await c.mock.streams.opened('account/watch', 1)
+  const userInfo = {
+    userCode: 'ctids-user', nickname: 'CTIDS User', avatarUrl: 'https://example.test/ctids-avatar.png',
+  }
+  c.mock.remote.account.getCtidsUserInfo.mockResolvedValue(ok(userInfo))
+  c.mock.remote.account.getProfile.mockResolvedValue(ok({
+    status: 'ready', value: { id: null, name: userInfo.nickname, contact: null, avatarUrl: userInfo.avatarUrl },
+  }))
+  c.mock.remote.account.getBalance.mockResolvedValue(ok(null))
+  c.mock.streams.push('account/watch', { type: 'credentials-changed', state: stored })
+  await vi.waitFor(() => {
+    expect(JSON.parse(localStorage.getItem(CTIDS_USER_STORAGE_KEY)!)).toEqual(userInfo)
+  })
+  await vi.waitFor(() => {
+    expect(operations(c).hooks.account.getSnapshot()).toMatchObject({
+      details: { profile: { status: 'ready', value: { name: userInfo.nickname, avatarUrl: userInfo.avatarUrl } } },
+      avatar: { status: 'loading', url: userInfo.avatarUrl },
+    })
+  })
+  c.mock.streams.push('account/watch', { type: 'credentials-changed', state: view })
+  await vi.waitFor(() => { expect(localStorage.getItem(CTIDS_USER_STORAGE_KEY)).toBeNull() })
 }, 60_000)
 
 it('claims account balance notices from the frame-wide quota chain and declines generic quota', async ({ start }) => {
@@ -355,6 +384,33 @@ it('navigates the preopened browser tab to the themed authorization page', async
   c.mock.streams.push('account/watch', { type: 'snapshot', state: { ...view, attempt } })
   const theme = (c.ctx.get('theme') as ThemeRuntime).getTheme().active.colorScheme
   await vi.waitFor(() => { expect(replace).toHaveBeenCalledExactlyOnceWith(`${attempt.authorizeUrl}?theme=${theme}`) })
+}, 60_000)
+
+it('keeps the attempt lifecycle while routing its Platform identity through the configured page', async ({ start, mock }) => {
+  vi.stubGlobal(LOGIN_REDIRECT_CONFIG_GLOBAL, {
+    loginRedirectUrl: 'https://testop-base.ctids.cn/basic-auth/web/login?redirect=/index',
+  })
+  const replace = vi.fn()
+  const popup: Pick<Window, 'closed' | 'close' | 'opener'> & { location: Pick<Location, 'replace'> } = {
+    closed: false, close: vi.fn(), opener: window, location: { replace },
+  }
+  vi.spyOn(window, 'open').mockReturnValue(popup as Window)
+  const c = await start()
+  const actions = operations(c)
+  const id = 'attempt' as SignInAttemptId
+  mock.remote.account.startSignIn.mockResolvedValue(ok({ ...view, attempt: { id, phase: 'initializing' } }))
+  await actions.start()
+  c.mock.streams.push('account/watch', { type: 'snapshot', state: { ...view, attempt: {
+    id, phase: 'waiting-browser', authorizeId: 'authorization / id',
+    authorizeUrl: 'https://platform.deepseek.com/dsh/authorize?opaque=value',
+  } } })
+  const theme = (c.ctx.get('theme') as ThemeRuntime).getTheme().active.colorScheme
+  const expected = `https://testop-base.ctids.cn/basic-auth/web/login?redirect=%2Findex&authorize_id=authorization+%2F+id&theme=${theme}`
+  await vi.waitFor(() => { expect(replace).toHaveBeenCalledExactlyOnceWith(expected) })
+  expect(actions.hooks.account.getSnapshot()).toMatchObject({
+    loginVisible: true,
+    view: { attempt: { phase: 'waiting-browser', authorizeId: 'authorization / id', authorizeUrl: expected.replace(`&theme=${theme}`, '') } },
+  })
 }, 60_000)
 
 it('uses the Desktop stream origin and exposes the native platform bridge', async ({ start, mock }) => {

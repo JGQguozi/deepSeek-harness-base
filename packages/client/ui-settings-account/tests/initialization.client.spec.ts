@@ -58,7 +58,7 @@ it.each(['accepted', 'refused', 'disconnected', 'pending'] as const)('initialize
       $on: () => () => {},
       session: { initializeDefaultModel },
       account: { getProfile: async () => ({ ok: true, value: null }), getBalance: async () => ({ ok: true, value: null }),
-        getNotifications },
+        getNotifications, getCtidsUserInfo: async () => ({ ok: true, value: null }) },
       $stream: () => ({
         signal: abort.signal, dispose: () => { abort.abort(); release.resolve(undefined) },
         async *[Symbol.asyncIterator]() {

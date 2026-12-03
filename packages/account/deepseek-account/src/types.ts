@@ -25,7 +25,11 @@ export type SignInErrorCode = 'no-response' | 'network' | 'protocol' | 'expired'
 export interface SignInAttemptView {
   readonly id: SignInAttemptId
   readonly phase: 'initializing' | 'waiting-browser' | 'exchanging' | 'committing' | 'succeeded' | 'cancelled' | 'expired' | 'failed'
+  /** Authorization-provider request identity; present with the browser destination. */
+  readonly authorizeId?: string
   readonly authorizeUrl?: string
+  /** The Host explicitly accepted this authorization URL's HTTP deployment. */
+  readonly allowInsecureHttp?: true
   readonly expiresAt?: number
   readonly errorCode?: SignInErrorCode
 }
@@ -40,6 +44,9 @@ export interface AccountView {
   readonly links: AccountLinks
   readonly attempt: SignInAttemptView | null
 }
+
+/** JSON user fields returned by the CTIDS current-user endpoint. */
+export type CtidsUserInfo = Record<string, JsonValue>
 
 /** Ordered account stream item; every item carries the latest safe state. */
 export interface AccountUpdate {

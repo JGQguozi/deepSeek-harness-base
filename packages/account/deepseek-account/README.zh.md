@@ -50,6 +50,8 @@ getNotifications 读取 `GET /api/v0/users/notifications/list`；getNotification
 
 余额请求使用 balanceTimeoutMs（默认 30,000ms）；超时返回失败结果，不清除账号，也不制造零余额。在插件行配置 platformOrigin、allowLoopbackHttp、requestTimeoutMs、balanceTimeoutMs 和 attemptTimeoutMs。HTTP 仅用于显式启用的本机开发。服务先在现有 Host webServer 注册 /oauth/callback，再调用 auth_init；校验 state、使用 S256 PKCE 授权码兑换一次，并在跳转 auth_exchange.biz_data.authorized_url 前提交授权记录。浏览器地址默认要求匹配配置的平台来源，并始终要求固定的 /dsh/authorize 或 /dsh/authorized 路径。完成页地址将 `login_source` 设为发起登录的客户端类型（`web` 或 `desktop`），并保留平台返回的其他查询参数。设备标识是独立的随机 UUID 记录，由使用同一凭证存储的进程共享；device_model 报告操作系统和架构。
 
+将 `authorizationProvider` 设为 `ctids` 后，继续复用相同的 Attempt、本机回调、取消、state 校验、凭据提交和账号状态订阅，仅替换 DeepSeek 的 `auth_init` 与 `auth_exchange`。Host 根据 `ctidsLoginAuthorizationUrl`、`ctidsBusinessAppId`、`ctidsLoginAuthorizationRedirectUri`、`ctidsAuthorizeResponseType` 和 `ctidsAuthorizeState` 构造 CTIDS `/login?redirect=<sso>` 地址；授权页使用独立生成的 DSH state 将 code 返回 Host。登录服务默认要求 HTTPS；只有可信测试部署可通过 `ctidsAllowInsecureLoginHttp` 显式允许 HTTP，该例外不适用于 `ctidsApiBaseUrl`。等待中的 CTIDS Attempt 会标记已校验的 HTTP 授权地址，使 Desktop 可以打开该地址；进入授权码兑换前会移除该标记。Host 随后向 `ctidsApiBaseUrl` 下的 `/account/auth/basic/user/sso-login` 提交 `code`、`grantType`、`state`、`redirectUrl` 和 `frontendType`；Desktop 按 CTIDS 接口要求使用前端类型 `5`。Host 只接受 code 为 `0`、`basicUserType` 为 `2`、`frontendType` 为 `5`、两个 token 和过期时间均有效的响应。它将包含 refreshToken 和过期时间在内的完整响应 `data` 保存在本地凭据记录中，再用 accessToken 作为 Bearer 凭据请求 `GET /account/user/get`。有效的用户响应与授权一并提交，其中的 `nickname` 和 `avatarUrl` 会组成不含 token 的账号资料，供现有侧边栏和设置界面使用；任一请求失败都会保持未登录状态。由于已提供的 CTIDS API 没有取消接口，CTIDS 取消仅在本地生效。CTIDS 模式不调用 DeepSeek 的余额、通知、内嵌页面和远程退出接口；退出登录只删除本地凭据。原 `deepseek` provider 仍是默认值，并保留 PKCE 初始化、兑换、取消、资料和退出登录行为。
+
 platformOrigin 默认为 `https://platform.deepseek.com`，用于登录、资料、余额、退出登录、外部导航和原生内嵌页面。harnessOrigin 默认为 `https://harness.deepseek.com`，仅用于通知 list、content 和 events 接口。私有部署需显式设置 harnessOrigin。二者均接受 HTTPS；启用 allowLoopbackHttp 后也接受回环 HTTP。模型和文件 token 目标使用 inferenceOrigin。
 
 `requestHeaders` 为 Platform 和通知 API 请求添加仅 Host 使用的请求头。`accountRequestHeaders` 为资料、余额、通知和原生内嵌页面覆盖这些请求头；Cookie 按名称合并。请求头值属于敏感配置，不包含在账号 UI 状态中。Authorization、X-DSH-Auth-Token、Host、Content-Type 及连接和消息分帧请求头由服务保留。客户端身份请求头覆盖部署配置中的同名请求头。重定向会失败，不会转发请求头。开发环境 Cookie 应保存在私有配置或环境变量中；不会自动收集浏览器 Cookie。
@@ -65,7 +67,7 @@ platformOrigin 默认为 `https://platform.deepseek.com`，用于登录、资料
       process.env.DSH_PLATFORM_COOKIE ? { Cookie: process.env.DSH_PLATFORM_COOKIE } : {}
 ```
 
-已鉴权客户端提供浏览器可访问的回调来源（含 SSH 本地转发端口）和 UI 类型。服务固定回调路径，并在初始化与兑换时使用同一个 redirect_uri。临时 `webserver/request` 监听器在通用路由准入前处理本 WebServer 的精确回调 authority 和路径，让合法跨站浏览器返回进入 state 与 PKCE 校验，而非 RPC 鉴权。完成、取消和卸载仅移除本次尝试的监听器。兑换失败发布 failed 状态，不自动重试：Web 关闭授权标签页，原标签页显示失败弹窗；回调页尝试自行关闭，并提供手动关闭提示。Desktop 收到 HTTP 204，并通过账号状态流聚焦现有登录界面。
+已鉴权客户端提供浏览器可访问的回调来源（含 SSH 本地转发端口）和 UI 类型。服务固定回调路径，并在初始化与兑换时使用同一个 redirect_uri。临时 `webserver/request` 监听器在通用路由准入前处理本 WebServer 的精确回调 authority 和路径，让合法跨站浏览器返回进入 state 与 PKCE 校验，而非 RPC 鉴权。等待中的 Attempt 视图在浏览器 URL 旁提供已校验的 Platform `authorizeId`，使客户端部署可以让同一请求经过自有授权页，且不会把它与本地 Attempt ID 混淆。完成、取消和卸载仅移除本次尝试的监听器。兑换失败发布 failed 状态，不自动重试：Web 关闭授权标签页，原标签页显示失败弹窗；回调页尝试自行关闭，并提供手动关闭提示。Desktop 收到 HTTP 204，并通过账号状态流聚焦现有登录界面。
 
 Host 诊断仅在请求、响应校验或登录失败时，通过 `console.error` 写入标准错误及 Host 调试器 Console，前缀为 `[deepseek-account]`。成功请求、调用方主动取消和正常账号状态变化不输出日志；请求超时仍记录为失败。失败诊断包含接口路径、HTTP 状态、数值响应码、失败阶段、校验失败的字段路径、实际类型和校验码，以及浏览器 URL 拒绝规则，不包含请求头、请求和响应正文、授权 URL 或原始异常。
 
@@ -73,7 +75,7 @@ Host 诊断仅在请求、响应校验或登录失败时，通过 `console.error
 
 inferenceOrigin 默认为 `https://api.deepseek.com`。私有部署 patch 可将其替换为一个精确的 HTTP(S) 来源（含端口），让推理及文件请求通过 x-dsh-auth-token 认证。配置不得包含路径、URL 凭证、查询或片段。其他来源要求授权由配置的 platformOrigin 签发；仍拒绝 Mock token。本机授权不能认证官方生产 API。部署地址保存在私有 patch 中，不随默认配置发布。
 
-服务初始化时，若有效的已存授权 issuer 与 platformOrigin 不同，会在使用方读取账号状态前删除该本地授权，以未登录态继续启动，不发送远端退登请求；API Key 和设备标识保留。存储错误仍明确报错，账号 HTTP 或响应校验失败不会删除来源匹配的授权。
+服务初始化时，若有效的已存授权 issuer 与当前 provider 配置的签发方不同，会在使用方读取账号状态前删除该本地授权，以未登录态继续启动，不发送远端退登请求；API Key 和设备标识保留。存储错误仍明确报错，账号 HTTP 或响应校验失败不会删除来源匹配的授权。
 
 <a id="understand-the-implementation"></a>
 ## 理解实现

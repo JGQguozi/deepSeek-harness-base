@@ -13,6 +13,24 @@ it('projects only safe account fields and refuses non-browser authorization sche
   for (const authorizeUrl of ['file:///tmp/example', 'javascript:alert(1)', 'http://example.com/login']) {
     expect(() => accountView({ ...state, attempt: { ...state.attempt, authorizeUrl } })).toThrow()
   }
+  const ctids = accountView({ ...state, attempt: {
+    ...state.attempt, authorizeUrl: 'https://testop-base.ctids.cn/basic-auth/web/login', allowInsecureHttp: true,
+  } })
+  expect(ctids.attempt).toMatchObject({
+    authorizeUrl: 'https://testop-base.ctids.cn/basic-auth/web/login', allowInsecureHttp: true,
+  })
+  for (const authorizeUrl of ['file:///tmp/example', 'javascript:alert(1)']) {
+    expect(() => accountView({ ...state, attempt: {
+      ...state.attempt, authorizeUrl, allowInsecureHttp: true,
+    } })).toThrow()
+  }
+  expect(() => accountView({ ...state, attempt: { ...state.attempt, allowInsecureHttp: false } })).toThrow()
+  expect(() => accountView({ ...state, attempt: {
+    id: 'test', phase: 'waiting-browser', allowInsecureHttp: true,
+  } })).toThrow()
+  expect(() => accountView({ ...state, attempt: {
+    ...state.attempt, phase: 'exchanging', allowInsecureHttp: true,
+  } })).toThrow()
   expect(() => accountView({ ...state, links: { usageUrl: 'file:///tmp/example', topUpUrl: 'https://example.com/top_up' } })).toThrow()
   expect(() => accountView({ ...state, attempt: { ...state.attempt, expiresAt: 'tomorrow' } })).toThrow()
   expect(() => accountView({ ...state, attempt: { ...state.attempt, errorCode: 'raw-server-message' } })).toThrow()

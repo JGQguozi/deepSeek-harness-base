@@ -24,12 +24,15 @@ export function accountView(value: unknown): AccountView {
   if (attempt !== null && (typeof attempt !== 'object' || !('id' in attempt) || typeof attempt.id !== 'string'
     || !('phase' in attempt) || !['initializing', 'waiting-browser', 'exchanging', 'committing', 'succeeded', 'cancelled', 'expired', 'failed'].includes(String(attempt.phase))
     || ('authorizeUrl' in attempt && typeof attempt.authorizeUrl !== 'string')
+    || ('allowInsecureHttp' in attempt
+      && (attempt.allowInsecureHttp !== true || !('authorizeUrl' in attempt) || attempt.phase !== 'waiting-browser'))
     || ('expiresAt' in attempt && (typeof attempt.expiresAt !== 'number' || !Number.isFinite(attempt.expiresAt)))
     || ('errorCode' in attempt && !['no-response', 'network', 'protocol', 'expired', 'storage'].includes(String(attempt.errorCode))))) {
     throw new Error('desktop account: invalid attempt')
   }
   if (attempt !== null && 'authorizeUrl' in attempt) {
-    validateBrowserDestination(String(attempt.authorizeUrl))
+    const allowInsecureHttp = 'allowInsecureHttp' in attempt && attempt.allowInsecureHttp === true
+    validateBrowserDestination(String(attempt.authorizeUrl), allowInsecureHttp)
   }
   const parsed = value as AccountView
   return {
@@ -38,17 +41,19 @@ export function accountView(value: unknown): AccountView {
     attempt: parsed.attempt === null ? null : {
       id: parsed.attempt.id, phase: parsed.attempt.phase,
       ...parsed.attempt.authorizeUrl === undefined ? {} : { authorizeUrl: parsed.attempt.authorizeUrl },
+      ...parsed.attempt.allowInsecureHttp === undefined ? {} : { allowInsecureHttp: parsed.attempt.allowInsecureHttp },
       ...parsed.attempt.expiresAt === undefined ? {} : { expiresAt: parsed.attempt.expiresAt },
       ...parsed.attempt.errorCode === undefined ? {} : { errorCode: parsed.attempt.errorCode },
     },
   }
 }
 
-/** Only HTTP loopback or HTTPS destinations can leave the native app. */
-function validateBrowserDestination(value: string): void {
+/** Only Host-approved authorization HTTP, loopback HTTP, and HTTPS destinations can leave the native app. */
+function validateBrowserDestination(value: string, allowInsecureHttp = false): void {
   const url = new URL(value)
   const loopback = ['localhost', '127.0.0.1', '[::1]'].includes(url.hostname)
-  if (url.username || url.password || !(url.protocol === 'https:' || (loopback && url.protocol === 'http:'))) {
+  if (url.username || url.password
+    || !(url.protocol === 'https:' || ((loopback || allowInsecureHttp) && url.protocol === 'http:'))) {
     throw new Error('desktop account: invalid browser destination')
   }
 }

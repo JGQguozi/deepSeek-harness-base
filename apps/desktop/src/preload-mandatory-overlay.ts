@@ -6,7 +6,6 @@ import { WINDOWS_TITLEBAR_HEIGHT } from './windows-layout.ts'
 
 /** Keep update actions on a private channel to the shell frame; the shared product DOM is not a tamper-proof display. */
 export function installMandatoryUpdateOverlay(): void {
-  let disposed = false
   let state: MandatoryUpdateView | undefined
   let host: HTMLDivElement | undefined
   let frame: HTMLIFrameElement | undefined
@@ -67,15 +66,9 @@ export function installMandatoryUpdateOverlay(): void {
     frame.focus()
   }
   ipcRenderer.on(MANDATORY_IPC.state, receive)
-  void ipcRenderer.invoke(MANDATORY_IPC.status).then((initial: MandatoryUpdateView) => {
-    if (!disposed && state === undefined) { state = initial; render() }
-  }, () => {
-    // Development may omit policy configuration; a later main-frame load still resynchronizes configured policy.
-  })
   window.addEventListener('keydown', blockBackgroundKey, true)
   window.addEventListener('DOMContentLoaded', render, { once: true })
   window.addEventListener('pagehide', () => {
-    disposed = true
     clearTimeout(closing)
     remove()
     ipcRenderer.off(MANDATORY_IPC.state, receive)

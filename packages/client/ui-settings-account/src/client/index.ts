@@ -14,6 +14,8 @@ import type { AccountUpdate, AccountDetails } from '@deepseek-ai/dsh-deepseek-ac
 import type { OnboardingChange } from './onboarding-contract.ts'
 import type { PlatformBridge } from './PlatformOverlay.tsx'
 import { ContactConfig, CONTACT_CONFIG_GLOBAL } from '../contact-config.ts'
+import { LoginRedirectConfig, LOGIN_REDIRECT_CONFIG_GLOBAL } from '../login-redirect-config.ts'
+import { projectLoginRedirect } from './login-redirect.ts'
 import { contactUrl } from './contact-url.ts'
 import { authorizeUrlWithTheme } from './authorize-url.ts'
 import { BrowserLogin } from './browser-login.ts'
@@ -32,6 +34,7 @@ import { DesktopOnboardingEntry, type DesktopOnboardingInjected } from './Deskto
 import { readOnboardingApiKeyPresence } from './onboarding-credentials.ts'
 import { refreshAfterReturn } from './account-refresh.ts'
 import { AccountAvatarLoader } from './account-avatar.ts'
+import { writeCtidsUserInfo } from './ctids-user-storage.ts'
 export type { AccountSectionInjected, AccountSectionProps } from './AccountSection.tsx'
 export type { AccountMenuProps } from './AccountMenu.tsx'
 export type { AccountSnapshot } from './AccountSection.tsx'
@@ -51,6 +54,8 @@ export function apply(ctx: Context): void {
   const t = ctx.locale.bind('settings.account')
   const page = globalThis as Partial<Record<typeof CONTACT_CONFIG_GLOBAL, unknown>>
   const config = ContactConfig(page[CONTACT_CONFIG_GLOBAL] ?? {})
+  const loginRedirectPage = globalThis as Partial<Record<typeof LOGIN_REDIRECT_CONFIG_GLOBAL, unknown>>
+  const loginRedirect = LoginRedirectConfig(loginRedirectPage[LOGIN_REDIRECT_CONFIG_GLOBAL] ?? {})
   let snapshot: AccountSnapshot = {
     view: undefined, details: undefined, avatar: undefined, failed: false, loginVisible: false, desktopOnboardingVisible: desktop,
   }
@@ -125,7 +130,7 @@ export function apply(ctx: Context): void {
         // A frame the stream delivered before the revocation is not this grant's to apply.
         if (grant.ended) return
         const credentialsChanged = frame.value.type === 'credentials-changed'
-        const view = frame.value.state
+        const view = projectLoginRedirect(frame.value.state, loginRedirect.loginRedirectUrl)
         const generationChanged = frame.generation !== accountGeneration
         const reset = credentialsChanged || generationChanged || snapshot.view?.status !== view.status || snapshot.failed
         accountGeneration = frame.generation
@@ -138,6 +143,22 @@ export function apply(ctx: Context): void {
         browser.update(view)
         frame.accept()
         ctx.emit('account-ui/change', snapshot, reset)
+        if (view.status === 'signed-out') {
+          try { writeCtidsUserInfo(null) }
+          catch (_error) { console.error('[deepseek-account] CTIDS user storage failed', { operation: 'remove' }) }
+        } else if (credentialsChanged || generationChanged || initialize) {
+          const syncGeneration = revision
+          void (async () => {
+            try {
+              const result = await ctx.remote.account.getCtidsUserInfo()
+              if (grant.ended || revision !== syncGeneration) return
+              if (!result.ok) throw new Error('CTIDS user read refused')
+              writeCtidsUserInfo(result.value)
+            } catch (_error) {
+              console.error('[deepseek-account] CTIDS user storage failed', { operation: 'write' })
+            }
+          })()
+        }
         if (initialize) void (async () => {
           try {
             const initialized = await ctx.remote.session.initializeDefaultModel()
@@ -235,7 +256,7 @@ export function apply(ctx: Context): void {
           desktop && transport?.streamBaseUrl !== undefined ? new URL(transport.streamBaseUrl).origin : window.location.origin,
           desktop ? 'desktop' : 'web')
         if (!result.ok) throw new Error('account start failed')
-        return result.value
+        return projectLoginRedirect(result.value, loginRedirect.loginRedirectUrl)
       }
       try {
         if (desktop) await request()
